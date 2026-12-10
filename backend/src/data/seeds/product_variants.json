@@ -1,0 +1,403 @@
+{
+  "_note": "FICTIONAL variant lists (SKUs) for the 15 demo products, keyed by model. Every SKU uses the product's core BOM parts plus the variant-specific parts listed here; 'variantParts' are the BOM parts that only some variants use. SKUs = each variant sold in each of its market packs. A pack decides where the SKU is registered. 'alt.' in a name means the variant uses an alternative part that is not in the demo BOM.",
+  "packs": {
+    "US": {
+      "label": "US pack",
+      "countries": ["US"]
+    },
+    "EU": {
+      "label": "EU pack",
+      "countries": ["EU", "CH"]
+    },
+    "UK": {
+      "label": "UK pack",
+      "countries": ["UK"]
+    },
+    "CA": {
+      "label": "Canada pack",
+      "countries": ["CA"]
+    },
+    "AP": {
+      "label": "APAC pack",
+      "countries": ["AU", "JP"]
+    },
+    "LA": {
+      "label": "LATAM pack",
+      "countries": ["BR"]
+    },
+    "CN": {
+      "label": "China pack",
+      "countries": ["CN"]
+    },
+    "IN": {
+      "label": "India pack",
+      "countries": ["IN"]
+    }
+  },
+  "products": {
+    "CM-220": {
+      "variantParts": ["LEAD-5", "ELC-220", "BAT-7422-A", "PCM-220"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "LA", "CN", "IN"],
+      "variants": [
+        {
+          "code": "5L",
+          "name": "5-lead ECG kit, battery",
+          "group": "Hospital",
+          "parts": ["LEAD-5", "ELC-220", "BAT-7422-A", "PCM-220"]
+        },
+        {
+          "code": "3L",
+          "name": "3-lead ECG kit (alt. cable), battery",
+          "group": "Hospital",
+          "parts": ["ELC-220", "BAT-7422-A", "PCM-220"]
+        },
+        {
+          "code": "SV",
+          "name": "Monitor only, battery (no accessories)",
+          "group": "Service",
+          "parts": ["BAT-7422-A", "PCM-220"]
+        },
+        {
+          "code": "MP",
+          "name": "5-lead ECG kit, mains only (no battery)",
+          "group": "Fixed",
+          "parts": ["LEAD-5", "ELC-220"],
+          "packs": ["US", "EU", "UK"]
+        }
+      ]
+    },
+    "PO-150": {
+      "variantParts": ["PO-PAD-02", "PO-LAN-07"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "LA", "IN"],
+      "variants": [
+        {
+          "code": "AD",
+          "name": "Adult finger pad, lanyard",
+          "group": "Adult",
+          "parts": ["PO-PAD-02", "PO-LAN-07"]
+        },
+        {
+          "code": "PD",
+          "name": "Paediatric finger pad (alt.), lanyard",
+          "group": "Paediatric",
+          "parts": ["PO-LAN-07"]
+        },
+        {
+          "code": "HM",
+          "name": "Home use, adult finger pad",
+          "group": "Home",
+          "parts": ["PO-PAD-02"],
+          "packs": ["US", "EU", "UK"]
+        }
+      ]
+    },
+    "IP-410": {
+      "variantParts": ["RN-WIFI-24"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "LA", "CN", "IN"],
+      "variants": [
+        {
+          "code": "CN",
+          "name": "Connected (Wi-Fi drug-library updates)",
+          "group": "Connected",
+          "parts": ["RN-WIFI-24"]
+        },
+        {
+          "code": "ST",
+          "name": "Standard (no Wi-Fi)",
+          "group": "Standard",
+          "parts": []
+        },
+        {
+          "code": "AM",
+          "name": "Ambulance mount (no Wi-Fi)",
+          "group": "Transport",
+          "parts": [],
+          "packs": ["US", "EU", "CA"]
+        }
+      ]
+    },
+    "VT-500": {
+      "variantParts": ["VT-O2S-03"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "LA", "CN", "IN"],
+      "variants": [
+        {
+          "code": "IC",
+          "name": "ICU, adult/paediatric, with O2 sensor",
+          "group": "ICU",
+          "parts": ["VT-O2S-03"]
+        },
+        {
+          "code": "TR",
+          "name": "Transport, without O2 sensor",
+          "group": "Transport",
+          "parts": []
+        }
+      ]
+    },
+    "BP-300": {
+      "variantParts": ["BP-CUF-01", "RN-BLE-52"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "IN"],
+      "variants": [
+        {
+          "code": "SB",
+          "name": "Standard cuff 22-42 cm, Bluetooth",
+          "group": "Standard cuff",
+          "parts": ["BP-CUF-01", "RN-BLE-52"]
+        },
+        {
+          "code": "SN",
+          "name": "Standard cuff 22-42 cm, no Bluetooth",
+          "group": "Standard cuff",
+          "parts": ["BP-CUF-01"]
+        },
+        {
+          "code": "LB",
+          "name": "Large cuff (alt.), Bluetooth",
+          "group": "Large cuff",
+          "parts": ["RN-BLE-52"]
+        },
+        {
+          "code": "LN",
+          "name": "Large cuff (alt.), no Bluetooth",
+          "group": "Large cuff",
+          "parts": []
+        }
+      ]
+    },
+    "AED-90": {
+      "variantParts": ["AED-PAD-04"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "LA", "CN"],
+      "variants": [
+        {
+          "code": "AD",
+          "name": "Adult pads",
+          "group": "Adult",
+          "parts": ["AED-PAD-04"]
+        },
+        {
+          "code": "PD",
+          "name": "Paediatric pads (alt.)",
+          "group": "Paediatric",
+          "parts": []
+        },
+        {
+          "code": "DU",
+          "name": "Adult + paediatric pads",
+          "group": "Dual",
+          "parts": ["AED-PAD-04"]
+        }
+      ]
+    },
+    "TH-20": {
+      "variantParts": ["TH-DOOR-05"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "LA", "CN", "IN"],
+      "variants": [
+        {
+          "code": "CL",
+          "name": "Clinical, screw-locked battery door",
+          "group": "Clinical",
+          "parts": ["TH-DOOR-05"]
+        },
+        {
+          "code": "HM",
+          "name": "Home, snap-fit battery door (alt.)",
+          "group": "Home",
+          "parts": []
+        }
+      ]
+    },
+    "US-700": {
+      "variantParts": ["US-PRB-C5", "US-PRB-L12", "RN-WIFI-24"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "CN"],
+      "variants": [
+        {
+          "code": "GI",
+          "name": "General imaging bundle (convex probe)",
+          "group": "General imaging",
+          "parts": ["US-PRB-C5"]
+        },
+        {
+          "code": "VA",
+          "name": "Vascular bundle (linear probe)",
+          "group": "Vascular",
+          "parts": ["US-PRB-L12"]
+        },
+        {
+          "code": "FU",
+          "name": "Full bundle (convex + linear, Wi-Fi)",
+          "group": "Full",
+          "parts": ["US-PRB-C5", "US-PRB-L12", "RN-WIFI-24"]
+        }
+      ]
+    },
+    "GM-50": {
+      "variantParts": ["GM-LAN-05", "GM-VIAL-04"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "LA", "CN", "IN"],
+      "variants": [
+        {
+          "code": "SK",
+          "name": "Starter kit (lancing device + strips)",
+          "group": "Starter kit",
+          "parts": ["GM-LAN-05", "GM-VIAL-04"]
+        },
+        {
+          "code": "MS",
+          "name": "Meter + strips",
+          "group": "Meter + strips",
+          "parts": ["GM-VIAL-04"]
+        },
+        {
+          "code": "MO",
+          "name": "Meter only",
+          "group": "Meter only",
+          "parts": []
+        }
+      ]
+    },
+    "NB-12": {
+      "variantParts": ["NB-MTH-03", "NB-MSK-04"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "LA", "IN"],
+      "variants": [
+        {
+          "code": "AK",
+          "name": "Adult kit (mouthpiece)",
+          "group": "Adult",
+          "parts": ["NB-MTH-03"]
+        },
+        {
+          "code": "PK",
+          "name": "Paediatric kit (mask)",
+          "group": "Paediatric",
+          "parts": ["NB-MSK-04"]
+        },
+        {
+          "code": "FK",
+          "name": "Family kit (mouthpiece + paediatric mask)",
+          "group": "Family",
+          "parts": ["NB-MTH-03", "NB-MSK-04"]
+        }
+      ]
+    },
+    "ES-400": {
+      "variantParts": ["ES-FSW-05"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "LA", "CN", "IN"],
+      "variants": [
+        {
+          "code": "FS",
+          "name": "With dual foot-switch",
+          "group": "Foot-switch",
+          "parts": ["ES-FSW-05"]
+        },
+        {
+          "code": "HC",
+          "name": "Hand-control only",
+          "group": "Hand-control",
+          "parts": []
+        }
+      ]
+    },
+    "NI-800": {
+      "variantParts": ["NI-HUM-06"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "CN", "IN"],
+      "variants": [
+        {
+          "code": "HU",
+          "name": "With humidifier",
+          "group": "Humidified",
+          "parts": ["NI-HUM-06"]
+        },
+        {
+          "code": "ST",
+          "name": "Standard (no humidifier)",
+          "group": "Standard",
+          "parts": []
+        },
+        {
+          "code": "TR",
+          "name": "Transport-ready (no humidifier)",
+          "group": "Transport",
+          "parts": [],
+          "packs": ["US", "EU"]
+        }
+      ]
+    },
+    "IN-60": {
+      "variantParts": ["IN-SET-03", "RN-BLE-52"],
+      "packs": ["US", "EU", "UK", "CA", "AP"],
+      "variants": [
+        {
+          "code": "6B",
+          "name": "6 mm cannula set, Bluetooth",
+          "group": "6 mm set",
+          "parts": ["IN-SET-03", "RN-BLE-52"]
+        },
+        {
+          "code": "9B",
+          "name": "9 mm cannula set (alt.), Bluetooth",
+          "group": "9 mm set",
+          "parts": ["RN-BLE-52"]
+        },
+        {
+          "code": "6N",
+          "name": "6 mm cannula set, no Bluetooth",
+          "group": "6 mm set",
+          "parts": ["IN-SET-03"]
+        }
+      ]
+    },
+    "IV-10": {
+      "variantParts": ["IV-FLT-03", "IV-YST-07"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "LA", "CN", "IN"],
+      "variants": [
+        {
+          "code": "BA",
+          "name": "Basic set",
+          "group": "Basic",
+          "parts": []
+        },
+        {
+          "code": "FI",
+          "name": "With 15 um in-line filter",
+          "group": "Filter",
+          "parts": ["IV-FLT-03"]
+        },
+        {
+          "code": "YS",
+          "name": "With needle-free Y-site",
+          "group": "Y-site",
+          "parts": ["IV-YST-07"]
+        },
+        {
+          "code": "FY",
+          "name": "Filter + Y-site",
+          "group": "Filter + Y-site",
+          "parts": ["IV-FLT-03", "IV-YST-07"]
+        }
+      ]
+    },
+    "SP-210": {
+      "variantParts": ["SP-SZ-03", "CP-LI-18650"],
+      "packs": ["US", "EU", "UK", "CA", "AP", "CN"],
+      "variants": [
+        {
+          "code": "AB",
+          "name": "Auto syringe-size detection, battery",
+          "group": "Auto detection",
+          "parts": ["SP-SZ-03", "CP-LI-18650"]
+        },
+        {
+          "code": "MB",
+          "name": "Manual size selection (alt.), battery",
+          "group": "Manual selection",
+          "parts": ["CP-LI-18650"]
+        },
+        {
+          "code": "AM",
+          "name": "Auto syringe-size detection, mains only",
+          "group": "Auto detection",
+          "parts": ["SP-SZ-03"]
+        }
+      ]
+    }
+  }
+}

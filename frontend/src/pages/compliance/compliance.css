@@ -1,0 +1,274 @@
+/* Home screen + Compliance Validation module. Uses the app's theme tokens (index.css). */
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+@media (max-width: 900px) {
+  .module-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.module-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  cursor: pointer;
+  transition: border-color 0.12s, transform 0.12s;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+}
+.module-card:hover:not(.disabled) {
+  border-color: var(--brand);
+  transform: translateY(-1px);
+}
+.module-card.disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+.module-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--brand-light);
+  color: var(--brand);
+}
+.module-icon.green {
+  background: var(--green-100);
+  color: var(--green-600);
+}
+.module-icon.gray {
+  background: var(--gray-100);
+  color: var(--gray-600);
+}
+.module-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+.module-desc {
+  font-size: 13.5px;
+  color: var(--ink-500);
+  line-height: 1.5;
+}
+.module-points {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: var(--ink-700);
+  line-height: 1.7;
+}
+.module-cta {
+  margin-top: auto;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brand);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Checklist */
+.cv-check-row {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1.3fr) minmax(0, 1fr) 120px;
+  gap: 10px;
+  align-items: start;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--ink-100);
+  font-size: 13px;
+}
+.cv-check-row:last-child {
+  border-bottom: none;
+}
+.cv-check-row .label {
+  font-weight: 600;
+  color: var(--ink-900);
+}
+.cv-check-row .basis {
+  font-size: 12px;
+  color: var(--ink-400);
+  margin-top: 2px;
+}
+.cv-check-row .files {
+  font-size: 12px;
+  color: var(--ink-500);
+  word-break: break-word;
+}
+@media (max-width: 700px) {
+  .cv-check-row {
+    grid-template-columns: 22px minmax(0, 1fr);
+  }
+  .cv-check-row .files,
+  .cv-check-row .status {
+    grid-column: 2;
+  }
+}
+
+.cv-toggles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 6px 16px;
+}
+.cv-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink-700);
+  cursor: pointer;
+}
+.cv-toggle input {
+  width: 16px;
+  height: 16px;
+}
+
+/* Findings */
+.cv-finding {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  background: var(--white);
+}
+.cv-finding-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.cv-finding-title {
+  font-weight: 600;
+  color: var(--ink-900);
+  font-size: 14px;
+}
+.cv-finding-cite {
+  font-size: 12px;
+  color: var(--ink-400);
+  margin-top: 2px;
+}
+.cv-finding-body {
+  font-size: 13px;
+  color: var(--ink-700);
+  margin-top: 8px;
+  line-height: 1.55;
+}
+.cv-update {
+  margin-top: 8px;
+  font-size: 13px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--amber-100);
+  color: var(--ink-900);
+}
+.cv-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 20px;
+  padding: 0 6px;
+  margin: 0 2px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--brand-light);
+  color: var(--brand);
+  border: none;
+  cursor: pointer;
+  vertical-align: baseline;
+}
+.cv-source {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--ink-100);
+  font-size: 13px;
+  scroll-margin-top: 80px;
+}
+.cv-source.flash {
+  background: var(--brand-light);
+}
+.cv-source:last-child {
+  border-bottom: none;
+}
+.cv-source-excerpt {
+  font-size: 12px;
+  color: var(--ink-500);
+  margin-top: 4px;
+}
+.cv-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.cv-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.cv-filter {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.cv-filter button {
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--ink-700);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.cv-filter button.active {
+  background: var(--brand-solid);
+  border-color: var(--brand);
+  color: #fff;
+}
+
+/* Records page: the page itself does not scroll; only the table scrolls inside the card. */
+.main-col:has(.records-page) {
+  overflow-y: hidden;
+}
+.content:has(.records-page) {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding-bottom: 24px;
+}
+.records-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.records-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+.records-card > div:first-child {
+  flex-shrink: 0;
+}
+.records-card .table-wrap {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: auto;
+}

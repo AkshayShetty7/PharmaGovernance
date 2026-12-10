@@ -1,0 +1,27 @@
+{
+  "_note": "FICTIONAL demo data for Certification Tracking. Certificate numbers, bodies and dates are invented; dates are relative to the day the seed runs (expiresInDays). Renewal pathways are demo values, not regulatory advice — Regulatory Affairs sets the real pathway per certificate. Run after seed:kb (it re-creates the 'seed' certificates).",
+  "pathwayDefaults": [
+    { "certTypePattern": "^EU (MDR|IVDR) CE certificate", "pathway": "Recertification" },
+    { "certTypePattern": "ISO 13485", "pathway": "Recertification" }
+  ],
+  "adjust": [
+    { "model": "ES-400", "certType": "EU MDR CE certificate", "expiresInDays": 80, "validityYears": 5 },
+    { "model": "VT-500", "certType": "EU MDR CE certificate", "expiresInDays": 165, "validityYears": 5 }
+  ],
+  "certificates": [
+    { "model": "IP-410", "countryCode": "UK", "certType": "UKCA certificate", "authority": "UK Approved Body 0000 (fictional)", "certNumber": "UKCA-DEMO-4101", "expiresInDays": 70, "validityYears": 5, "renewalPathway": "Recertification" },
+    { "model": "IP-410", "countryCode": "CA", "certType": "Medical device licence (MDL)", "authority": "Health Canada", "certNumber": "MDL-DEMO-41010", "expiresInDays": 400, "validityYears": 5, "renewalPathway": "Renewal" },
+    { "model": "BP-300", "countryCode": "BR", "certType": "ANVISA registration", "authority": "ANVISA", "certNumber": "ANV-DEMO-3000", "expiresInDays": 120, "validityYears": 10, "renewalPathway": "Renewal" },
+    { "model": "BP-300", "countryCode": "CH", "certType": "Swiss conformity certificate (MedDO)", "authority": "Swiss conformity body (fictional)", "certNumber": "CH-DEMO-3001", "expiresInDays": 600, "validityYears": 5, "renewalPathway": "Recertification" },
+    { "model": "VT-500", "countryCode": "CA", "certType": "Medical device licence (MDL)", "authority": "Health Canada", "certNumber": "MDL-DEMO-50050", "expiresInDays": -20, "validityYears": 5, "renewalPathway": "Renewal", "status": "Expired" },
+    { "model": "IN-60", "countryCode": "AU", "certType": "TGA conformity assessment certificate", "authority": "TGA", "certNumber": "TGA-DEMO-0060", "expiresInDays": 45, "validityYears": 5, "renewalPathway": "Recertification" },
+    { "model": "SP-210", "countryCode": "JP", "certType": "Marketing certification (RCB)", "authority": "Registered Certification Body (fictional)", "certNumber": "JP-DEMO-2100", "expiresInDays": 250, "validityYears": 5, "renewalPathway": "Renewal" },
+    { "model": "SP-210", "countryCode": "UK", "certType": "UKCA certificate", "authority": "UK Approved Body 0000 (fictional)", "certNumber": "UKCA-DEMO-2101", "expiresInDays": 140, "validityYears": 5, "renewalPathway": "Recertification" },
+    { "model": "CM-220", "countryCode": "CN", "certType": "NMPA registration certificate", "authority": "NMPA", "certNumber": "NMPA-DEMO-2200", "expiresInDays": 175, "validityYears": 5, "renewalPathway": "Renewal" },
+    { "model": "US-700", "countryCode": "UK", "certType": "UKCA certificate", "authority": "UK Approved Body 0000 (fictional)", "certNumber": "UKCA-DEMO-7000", "expiresInDays": 210, "validityYears": 5, "renewalPathway": "Resubmission" }
+  ],
+  "history": [
+    { "model": "ES-400", "countryCode": "EU", "certType": "EU MDD CE certificate", "authority": "Notified Body 0000 (fictional)", "certNumber": "MDD-DEMO-4000", "expiresInDays": -1746, "validityYears": 5, "status": "Expired", "renewalPathway": "None", "notes": "Previous certificate (MDD), replaced by the EU MDR CE certificate." },
+    { "model": "IP-410", "countryCode": "UK", "certType": "UKCA certificate", "authority": "UK Approved Body 0000 (fictional)", "certNumber": "UKCA-DEMO-4100", "expiresInDays": -1756, "validityYears": 5, "status": "Expired", "renewalPathway": "None", "notes": "Previous UKCA certificate." }
+  ]
+}

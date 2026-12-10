@@ -1,0 +1,435 @@
+:root {
+  /* Brand */
+  --brand: #4361ee;
+  --brand-dark: #3046d6;
+  --brand-light: #eef1fe;
+
+  /* Neutrals */
+  --ink-900: #1b2559;
+  --ink-700: #3b4569;
+  --ink-500: #6e7697;
+  --ink-400: #a3aac6;
+  --ink-300: #cfd4e8;
+  --ink-200: #e5e8f4;
+  --ink-100: #eff1f9;
+  --ink-50: #f4f6fc;
+  --white: #ffffff;
+
+  /* Sidebar */
+  --sidebar-bg: #3243c9;
+  --sidebar-bg-active: #ffffff;
+  --sidebar-text: #e3e7ff;
+  --sidebar-text-dim: #aab4f6;
+  --sidebar-border: rgba(255, 255, 255, 0.14);
+
+  /* Status */
+  --red-600: #dc2626;
+  --red-100: #fee2e2;
+  --amber-600: #d97706;
+  --amber-100: #fef3c7;
+  --green-600: #0f9f6e;
+  --green-100: #dcf7ec;
+  --blue-600: #4361ee;
+  --blue-100: #e3e8fd;
+  --gray-600: #6e7697;
+  --gray-100: #eff1f9;
+  --purple-600: #7c5cf5;
+  --purple-100: #efeafe;
+
+  --border: #e6e9f5;
+  --hover-bg: #f3f4ff;          /* row / list hover tint */
+  --hover-accent: #4361ee;      /* left accent bar on hover */
+  --border-strong: #d5daf0;
+  --shadow-card: 0 1px 2px rgba(27, 37, 89, 0.04), 0 6px 18px rgba(67, 97, 238, 0.06);
+  --shadow-md: 0 8px 24px rgba(27, 37, 89, 0.1);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  --sans:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica,
+    Arial, sans-serif;
+
+  /* Solid fills that carry white text (buttons, active tabs, chat bubbles) */
+  --brand-solid: #4361ee;
+  --brand-solid-hover: #3349d8;
+  --red-solid: #dc2626;
+  --on-chart: #ffffff; /* text drawn on top of solid chart / heat-map colours */
+
+  /* Chart palette (SVG charts, donuts, legends) */
+  --chart-blue: #4361ee;
+  --chart-blue-light: #8fa2ff;
+  --chart-blue-deep: #2f3fc4;
+  --chart-green: #0f9f6e;
+  --chart-amber: #d97706;
+  --chart-red: #dc2626;
+  --chart-purple: #8b5cf6;
+  --chart-cyan: #1ea7fd;
+  --chart-pink: #db2777;
+  --chart-lime: #65a30d;
+  --chart-slate: #94a3b8;
+  --chart-slate-soft: #cbd5e1;
+  --chart-mint: #a7f3d0;
+  --chart-rose: #fca5a5;
+
+  /* Risk matrix (compliance gaps) */
+  --heat-low: #dcfce7;
+  --heat-mid: #fef3c7;
+  --heat-high: #fecaca;
+  --heat-crit: #dc2626;
+
+  /* Warning banner */
+  --alert-border: #fde68a;
+  --alert-text: #92400e;
+
+  --shadow-pop: 0 10px 30px rgba(27, 37, 89, 0.12);
+
+  font-family: var(--sans);
+  color: var(--ink-700);
+  background: var(--ink-50);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+}
+
+/* ==================== Dark theme (cool slate-navy) ====================
+   Every colour in the app is drawn from these variables, so re-pointing them here
+   re-themes the whole app — cards, pills, charts, inputs, the sidebar, etc.
+   Toggle by setting data-theme="dark" on <html> (see hooks/useTheme.ts).
+
+   Design rules
+   - Cool blue-slate neutrals (same hue family as the light theme's slate + the blue brand)
+   - Three clear surface layers: sidebar < page < card < hover   (deeper = further back)
+   - Text >= 5:1 on every surface; muted text >= 5:1; decorative lines >= 3:1
+   - Brand is split in two: --brand (light blue, for text/links/icons) and
+     --brand-solid (deeper blue, for fills that carry white text -> 4.7:1)
+   - Status colours are bright pastels on translucent tints (pill text 5.4–6.8:1)
+   - Solid chart/heat colours carry DARK text (--on-chart), not white */
+:root[data-theme="dark"] {
+  /* Brand */
+  --brand: #8b9cff;
+  --brand-dark: #a9b5ff;
+  --brand-light: rgba(139, 156, 255, 0.16);
+  --brand-solid: #4f63f0;
+  --brand-solid-hover: #4357e0;
+  --red-solid: #c93a36;
+  --on-chart: #10142c;
+
+  /* Neutrals — --white is the "card" surface, --ink-50 the page */
+  --ink-900: #eef0fb;
+  --ink-700: #cdd2ea;
+  --ink-500: #9ea6c8;
+  --ink-400: #8590b5;
+  --ink-300: #56608a;
+  --ink-200: #2c3460;
+  --ink-100: #1f2650;
+  --ink-50: #10142c;
+  --white: #181e3d;
+
+  /* Sidebar — deepest layer */
+  --sidebar-bg: #1c2470;
+  --sidebar-bg-active: #ffffff;
+  --sidebar-text: #d5dafc;
+  --sidebar-text-dim: #8f9ae0;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+
+  /* Status — bright text on soft translucent tints */
+  --red-600: #ff8a80;
+  --red-100: rgba(255, 138, 128, 0.16);
+  --amber-600: #f5bd5c;
+  --amber-100: rgba(245, 189, 92, 0.16);
+  --green-600: #5fd68a;
+  --green-100: rgba(95, 214, 138, 0.16);
+  --blue-600: #8b9cff;
+  --blue-100: rgba(139, 156, 255, 0.16);
+  --gray-600: #a3b0c4;
+  --gray-100: rgba(163, 176, 196, 0.16);
+  --purple-600: #bfa5ff;
+  --purple-100: rgba(191, 165, 255, 0.16);
+
+  /* Charts */
+  --chart-blue: #7b8fff;
+  --chart-blue-light: #aab6ff;
+  --chart-blue-deep: #4f63f0;
+  --chart-green: #4ade80;
+  --chart-amber: #fbbf24;
+  --chart-red: #f87171;
+  --chart-purple: #a78bfa;
+  --chart-cyan: #38bdf8;
+  --chart-pink: #f472b6;
+  --chart-lime: #a3e635;
+  --chart-slate: #8494ad;
+  --chart-slate-soft: #3d4672;
+  --chart-mint: #6ee7b7;
+  --chart-rose: #fca5a5;
+
+  /* Risk matrix */
+  --heat-low: rgba(74, 222, 128, 0.22);
+  --heat-mid: rgba(251, 191, 36, 0.22);
+  --heat-high: rgba(248, 113, 113, 0.3);
+  --heat-crit: #d23f3a;
+
+  /* Warning banner */
+  --alert-border: rgba(245, 189, 92, 0.38);
+  --alert-text: #f5bd5c;
+
+  /* Borders: soft indigo lines, never near-white */
+  --border: #262d55;
+  --border-strong: #343c6b;
+  --hover-bg: rgba(139, 156, 255, 0.08);
+  --hover-accent: #8b9cff;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 4px 14px rgba(0, 0, 0, 0.18);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.5);
+  --shadow-pop: 0 6px 22px rgba(0, 0, 0, 0.55);
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--ink-50);
+  color: var(--ink-700);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+/* Keep the theme switch smooth on the surfaces people look at most,
+   without paying an animation cost on every single element. */
+.sidebar,
+.card,
+.stat-card,
+.simple-card,
+.gap-summary-card,
+.confidence-chip,
+input,
+select,
+textarea,
+.search-box,
+.btn {
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Dark-mode scrollbars (Firefox + WebKit/Chromium) */
+:root[data-theme="dark"] {
+  scrollbar-color: var(--ink-200) transparent;
+}
+:root[data-theme="dark"] ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+:root[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: transparent;
+}
+:root[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background-color: var(--ink-200);
+  border-radius: 999px;
+  border: 3px solid var(--ink-50);
+}
+:root[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ink-300);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  color: var(--ink-900);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+svg {
+  display: block;
+}
+
+/* ===== Sidebar: tiny scrollbar (no background, no arrows) ===== */
+.sidebar .sb-history {
+  overflow-y: auto !important;
+  scrollbar-gutter: auto;
+}
+.sidebar .sb-history::-webkit-scrollbar {
+  width: 4px !important;
+  height: 4px !important;
+  background: transparent !important;
+}
+.sidebar .sb-history::-webkit-scrollbar-track {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.sidebar .sb-history::-webkit-scrollbar-track-piece {
+  background: transparent !important;
+}
+.sidebar .sb-history::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.45) !important;
+  border-radius: 999px !important;
+  border: 0 !important;
+}
+.sidebar .sb-history::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(148, 163, 184, 0.8) !important;
+}
+.sidebar .sb-history::-webkit-scrollbar-button,
+.sidebar .sb-history::-webkit-scrollbar-corner {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+/* Firefox only (Chrome/Edge would ignore the rules above if these were set globally) */
+@supports not selector(::-webkit-scrollbar) {
+  .sidebar .sb-history {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148, 163, 184, 0.45) transparent;
+  }
+}
+
+/* ===== Sidebar: royal-blue gradient (both themes) ===== */
+:root .sidebar {
+  background: #3243c9; /* one solid royal blue, top to bottom */
+  border-right: none;
+  box-shadow: 2px 0 18px rgba(49, 66, 201, 0.18);
+}
+:root[data-theme="dark"] .sidebar {
+  background: linear-gradient(180deg, #212a82 0%, #1a2170 50%, #141a58 100%);
+  box-shadow: none;
+}
+.sidebar .sb-brand-name { color: #ffffff; letter-spacing: 0.01em; }
+.sidebar .sb-icon-btn:hover,
+.sidebar .sb-link:hover,
+.sidebar .sb-sublink:hover,
+.sidebar .sb-history-item:hover,
+.sidebar .sb-section-toggle:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+.sidebar .sb-link.active,
+.sidebar .sb-history-item.active {
+  position: relative;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+.sidebar .sb-link.active::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 8px;
+  bottom: 8px;
+  width: 4px;
+  border-radius: 0 4px 4px 0;
+  background: #ffffff;
+}
+.sidebar .sb-sublink { color: var(--sidebar-text); }
+.sidebar .sb-sublink::before { border-left-color: rgba(255, 255, 255, 0.22); }
+.sidebar .sb-sublink.active {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  font-weight: 600;
+}
+.sidebar .sb-sublink.active::before { border-left: 2px solid #ffffff; }
+.sidebar .sb-group-chev { color: var(--sidebar-text-dim); }
+.sidebar .sb-risk.high { background: #ff8f8f; }
+.sidebar .sb-risk.medium { background: #ffd166; }
+.sidebar .sb-risk.low { background: #6ee7b7; }
+.sidebar .sb-delete:hover { background: rgba(255, 255, 255, 0.16); color: #ffffff; }
+.sidebar .sb-history::-webkit-scrollbar-thumb { background-color: rgba(255, 255, 255, 0.3) !important; }
+
+/* AI assistant banner uses the same blue as the sidebar */
+:root .ai-assistant-bar {
+  background: linear-gradient(120deg, #4a5df0 0%, #3243c9 100%);
+  box-shadow: 0 8px 24px rgba(67, 97, 238, 0.22);
+}
+:root[data-theme="dark"] .ai-assistant-bar { background: linear-gradient(120deg, #232c8a, #161c5e); box-shadow: none; }
+.ai-assistant-bar .ai-assistant-icon { background: rgba(255, 255, 255, 0.18); }
+
+/* ===== Change Requests page: use the full width, no nested / stray scrollbars ===== */
+.app-shell .main-col {
+  overflow-x: hidden; /* removes the stray horizontal scrollbar at the bottom of the page */
+}
+.content:has(.cr-page) {
+  max-width: none; /* use the whole screen instead of a 1440px centred column */
+  padding-left: 40px;
+  padding-right: 40px;
+}
+.cr-page .table-wrap {
+  max-height: none; /* no scrollbar inside the card - the page itself scrolls */
+  overflow-y: visible;
+  overflow-x: auto;
+}
+.cr-page table.data-table th {
+  position: static;
+  white-space: nowrap;
+}
+.cr-page table.data-table td {
+  white-space: nowrap; /* product, type, dates stay on one line */
+}
+.cr-page .country-chips {
+  flex-wrap: nowrap; /* all country tags in one row */
+}
+/* ===== Change Requests page: lighter table text ===== */
+.cr-page table.data-table td {
+  font-weight: 300;
+  color: var(--ink-500);
+}
+/* Keep the key identifiers readable, but not heavy */
+.cr-page table.data-table td.mono {
+  font-weight: 400;
+  color: var(--ink-700);
+}
+.cr-page table.data-table td .muted-note,
+.cr-page table.data-table td div {
+  font-weight: 300;
+}
+/* Pills and country chips keep their own weight */
+.cr-page table.data-table td .pill,
+.cr-page table.data-table td .country-chip {
+  font-weight: 500;
+}

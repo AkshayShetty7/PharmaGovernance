@@ -1,0 +1,40 @@
+{
+  "_note": "FICTIONAL demo data for Document Review. Only documents with a periodic review cycle whose text states NO review date get an assumed last-review date here; they are marked 'assumed' and shown as 'Demo – assumed' in the app. Review dates stated in the document text (Labeling, QMS summary), review cycles stated in the text ('reviewed quarterly', 'requalification annually') and standards flags are read from the documents at run time, not from this file. daysAgo is relative to the day the seed runs. Products are the '(Compliance Demo)' products from seedComplianceDemo.ts.",
+  "reviews": [
+    { "model": "CF-200", "docType": "Risk management file", "daysAgo": 98, "note": "Quarterly post-market review of the risk file (demo)." },
+    { "model": "CF-200", "docType": "Instructions for use (IFU)", "date": "2025-11-04", "note": "Reviewed together with labeling (record LBL-REV-CF-200, demo)." },
+    { "model": "CF-200", "docType": "Cybersecurity documentation", "daysAgo": 205, "note": "Annual SBOM / vulnerability review (demo)." },
+
+    { "model": "BP-50", "docType": "Risk management file", "daysAgo": 40, "note": "Quarterly post-market review of the risk file (demo)." },
+    { "model": "BP-50", "docType": "Instructions for use (IFU)", "date": "2025-11-04", "note": "Reviewed together with labeling (record LBL-REV-BP-50, demo)." },
+    { "model": "BP-50", "docType": "Cybersecurity documentation", "daysAgo": 330, "note": "Annual SBOM / vulnerability review (demo)." },
+
+    { "model": "GT-3", "docType": "Risk management file", "daysAgo": 120, "note": "Quarterly post-market review of the risk file (demo)." },
+    { "model": "GT-3", "docType": "Instructions for use (IFU)", "date": "2025-11-04", "note": "Reviewed together with labeling (record LBL-REV-GT-3, demo)." },
+    { "model": "GT-3", "docType": "Cybersecurity documentation", "daysAgo": 400, "note": "Annual SBOM / vulnerability review (demo)." },
+
+    { "model": "OX-10", "docType": "Risk management file", "daysAgo": 70, "note": "Quarterly post-market review of the risk file (demo)." },
+    { "model": "OX-10", "docType": "Instructions for use (IFU)", "date": "2025-11-04", "note": "Reviewed together with labeling (record LBL-REV-OX-10, demo)." },
+
+    { "model": "NB-7", "docType": "Risk management file", "daysAgo": 30, "note": "Quarterly post-market review of the risk file (demo)." },
+    { "model": "NB-7", "docType": "Instructions for use (IFU)", "date": "2025-11-04", "note": "Reviewed together with labeling (record LBL-REV-NB-7, demo)." },
+
+    { "model": "ES-400", "docType": "Risk management file", "daysAgo": 85, "note": "Quarterly post-market review of the risk file (demo)." },
+    { "model": "ES-400", "docType": "Instructions for use (IFU)", "date": "2025-11-04", "note": "Reviewed together with labeling (record LBL-REV-ES-400, demo)." },
+
+    { "model": "TQ-1", "docType": "Risk management file", "daysAgo": 60, "note": "Quarterly post-market review of the risk file (demo)." },
+    { "model": "TQ-1", "docType": "Instructions for use (IFU)", "date": "2025-11-04", "note": "Reviewed together with labeling (record LBL-REV-TQ-1, demo)." },
+
+    { "model": "SD-10", "docType": "Risk management file", "daysAgo": 150, "note": "Quarterly post-market review of the risk file (demo)." },
+    { "model": "SD-10", "docType": "Instructions for use (IFU)", "date": "2025-11-04", "note": "Reviewed together with labeling (record LBL-REV-SD-10, demo)." },
+    { "model": "SD-10", "docType": "Sterilization validation", "daysAgo": 300, "note": "Annual EO requalification (demo)." },
+
+    { "model": "CT-E5", "docType": "Risk management file", "daysAgo": 20, "note": "Quarterly post-market review of the risk file (demo)." },
+    { "model": "CT-E5", "docType": "Instructions for use (IFU)", "date": "2025-11-04", "note": "Reviewed together with labeling (record LBL-REV-CT-E5, demo)." },
+
+    { "model": "RG-1", "docType": "Risk management file", "daysAgo": 95, "note": "Quarterly post-market review of the risk file (demo)." },
+    { "model": "RG-1", "docType": "Instructions for use (IFU)", "date": "2025-11-04", "note": "Reviewed together with labeling (record LBL-REV-RG-1, demo)." },
+    { "model": "RG-1", "docType": "Cybersecurity documentation", "daysAgo": 100, "note": "Annual SBOM / vulnerability review (demo)." },
+    { "model": "RG-1", "docType": "Sterilization validation", "daysAgo": 380, "note": "Annual EO requalification (demo)." }
+  ]
+}

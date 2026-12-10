@@ -1,0 +1,2 @@
+ALTER TABLE changes
+  ADD COLUMN IF NOT EXISTS target_markets TEXT[] NOT NULL DEFAULT ARRAY['US', 'EU'];

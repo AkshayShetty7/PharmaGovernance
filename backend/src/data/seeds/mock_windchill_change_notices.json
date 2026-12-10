@@ -1,0 +1,95 @@
+{
+  "_note": "FICTIONAL change notices for the demo. The shape is modelled on Windchill REST Services (ChangeMgmt domain, OData style) so the mock can be replaced by a real Windchill connection later — confirm field names against the client's Windchill instance. Part numbers match the demo products' BOMs so the product is found automatically. People are roles, not real names.",
+  "value": [
+    {
+      "Number": "ECN-2026-0142",
+      "Name": "Change SpO2 sensor LED supplier on PO-150",
+      "Description": "Replace the red/IR LED + photodiode sensor PO-SEN-01 (rev C) with a part from a new supplier (rev D). The new LED has a different peak wavelength (red 655 nm instead of 660 nm) and a new photodiode. SpO2 calibration curve in firmware will be updated to match. Applies to Pulse Oximeter PO-150.",
+      "ChangeReason": "Current LED supplier is ending production of this part.",
+      "Category": { "Value": "SUPPLIER", "Display": "Supplier" },
+      "State": { "Value": "UNDERREVIEW", "Display": "Under Review" },
+      "NeedDate": "2026-12-15",
+      "CreatedBy": "R&D Engineering – Patient Monitoring",
+      "AffectedObjects": [
+        {
+          "Number": "PO-SEN-01",
+          "Name": "Red/IR LED + photodiode sensor",
+          "Revision": "C",
+          "ResultingRevision": "D",
+          "ChangeDescription": "New supplier, LED peak wavelength 660 nm -> 655 nm, new photodiode"
+        },
+        {
+          "Number": "PO-MCU-05",
+          "Name": "Main PCB with MCU",
+          "Revision": "B",
+          "ResultingRevision": "C",
+          "ChangeDescription": "Firmware: updated SpO2 calibration curve"
+        }
+      ]
+    },
+    {
+      "Number": "ECN-2026-0147",
+      "Name": "Battery door screw change on TH-20",
+      "Description": "Change the screw used on the battery door TH-DOOR-05 from a Phillips-head to a Torx-head screw of the same size, thread and material (stainless steel A2). No change to the housing, the door, the battery, electronics, software or labeling. Applies to Clinical Thermometer TH-20.",
+      "ChangeReason": "Assembly line tooling standardisation.",
+      "Category": { "Value": "DESIGN", "Display": "Design" },
+      "State": { "Value": "UNDERREVIEW", "Display": "Under Review" },
+      "NeedDate": "2026-11-30",
+      "CreatedBy": "Manufacturing Engineering",
+      "AffectedObjects": [
+        {
+          "Number": "TH-DOOR-05",
+          "Name": "Screw-locked battery door",
+          "Revision": "A",
+          "ResultingRevision": "B",
+          "ChangeDescription": "Door screw Phillips -> Torx, same dimensions and material"
+        }
+      ]
+    },
+    {
+      "Number": "ECN-2026-0151",
+      "Name": "Occlusion alarm algorithm update on SP-210",
+      "Description": "Change the occlusion detection algorithm that reads the plunger force sensor STK-PRS-200. The alarm threshold changes from a fixed 80 kPa to a flow-rate-dependent threshold (40–120 kPa) to reduce time-to-alarm at low flow rates. New firmware version 3.0. Applies to Syringe Pump SP-210.",
+      "ChangeReason": "Customer complaints about slow occlusion alarms at low infusion rates.",
+      "Category": { "Value": "SOFTWARE", "Display": "Software" },
+      "State": { "Value": "UNDERREVIEW", "Display": "Under Review" },
+      "NeedDate": "2027-02-01",
+      "CreatedBy": "R&D Engineering – Infusion",
+      "AffectedObjects": [
+        {
+          "Number": "STK-PRS-200",
+          "Name": "Plunger force sensor",
+          "Revision": "B",
+          "ResultingRevision": "B",
+          "ChangeDescription": "No hardware change; read by the new algorithm"
+        },
+        {
+          "Number": "SP-FW-300",
+          "Name": "Pump firmware",
+          "Revision": "2.4",
+          "ResultingRevision": "3.0",
+          "ChangeDescription": "New flow-dependent occlusion threshold"
+        }
+      ]
+    },
+    {
+      "Number": "ECN-2026-0155",
+      "Name": "Backup battery cell source change on IP-410",
+      "Description": "Second source for the Li-ion cells inside the backup battery pack CP-LI-18650. Same chemistry, same nominal voltage (10.8 V) and capacity, same dimensions; the pack, protection circuit and charging are unchanged. The new cells are certified to IEC 62133-2. Applies to Infusion Pump IP-410.",
+      "ChangeReason": "Supply-chain resilience (second source).",
+      "Category": { "Value": "SUPPLIER", "Display": "Supplier" },
+      "State": { "Value": "UNDERREVIEW", "Display": "Under Review" },
+      "NeedDate": "2027-01-15",
+      "CreatedBy": "Supply Chain Engineering",
+      "AffectedObjects": [
+        {
+          "Number": "CP-LI-18650",
+          "Name": "Li-ion backup battery 10.8 V",
+          "Revision": "C",
+          "ResultingRevision": "C.1",
+          "ChangeDescription": "Alternative cell supplier, equivalent specification"
+        }
+      ]
+    }
+  ]
+}

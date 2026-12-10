@@ -1,0 +1,1940 @@
+{
+  "_note": "FICTIONAL demo products for testing. FDA product codes are real (verified on openFDA); all names, part numbers, companies and certificate/510(k)/PMA numbers are invented.",
+  "products": [
+    {
+      "name": "Cardiac Monitor (Demo)",
+      "model": "CM-220",
+      "version": "v2.2.1",
+      "productLine": "Patient Monitoring",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "DRT",
+      "bom": [
+        {
+          "partNumber": "HSG-F-220",
+          "description": "Front housing",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "ABS AB-400",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "HSG-R-220",
+          "description": "Rear housing",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "ABS AB-400",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "MB-220",
+          "description": "Main board rev B",
+          "manufacturer": "BoardWorks",
+          "supplier": "BoardWorks",
+          "material": "FR-4",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "LCD-43",
+          "description": "4.3in TFT display",
+          "manufacturer": "DispCo",
+          "supplier": "DispCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "BAT-7422-A",
+          "description": "Li-ion battery pack 7.4 V 2200 mAh (cell LA-18650-22)",
+          "manufacturer": "Supplier A",
+          "supplier": "Supplier A",
+          "material": "LiCoO2, nickel-plated steel can",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "PCM-220",
+          "description": "Battery protection board",
+          "manufacturer": "Supplier A",
+          "supplier": "Supplier A",
+          "material": "FR-4",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "LEAD-5",
+          "description": "5-lead ECG cable",
+          "manufacturer": "CableCo",
+          "supplier": "CableCo",
+          "material": "TPU jacket",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "ELC-220",
+          "description": "Single-use ECG electrode (pack of 5)",
+          "manufacturer": "Manufacturer X",
+          "supplier": "Manufacturer X",
+          "material": "Hydrogel HG-12, foam",
+          "quantity": "1",
+          "unit": "pk",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "CRT-OUT",
+          "description": "Outer shipping carton 420x320x260 mm",
+          "manufacturer": "BoxCo",
+          "supplier": "BoxCo",
+          "material": "Corrugated C-flute",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0220",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2023-06-01",
+          "expiresOn": "2028-05-31",
+          "status": "Active",
+          "notes": "Annex IX, Class IIa"
+        },
+        {
+          "certType": "IEC 60601-1 / -1-2 / -1-8 test report",
+          "certNumber": "TR-601-220",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2022-03-10",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "IEC 62133-2 battery report",
+          "certNumber": "TR-62133-A",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2022-02-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": "Supplier A cell only"
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Cardiac Monitor (Demo) model CM-220 v2.2.1\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nContinuous ECG waveform display and heart-rate monitoring with high/low rate alarms for adult patients in hospitals, used by trained healthcare professionals. It does not interpret cardiac rhythm.\nSpecification: Continuous ECG (3/5-lead) and heart-rate monitoring with rate alarms. 4.3in display. Li-ion 7.4 V 2200 mAh, 8 h runtime, USB-C charging. Hospital use by clinicians.\nClassification: FDA Class II, 21 CFR 870.2300 (DRT). EU MDR Class IIa (Rule 10).\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- HSG-F-220: Front housing; manufacturer PolyCo; material ABS AB-400\n- HSG-R-220: Rear housing; manufacturer PolyCo; material ABS AB-400\n- MB-220: Main board rev B; manufacturer BoardWorks; material FR-4\n- LCD-43: 4.3in TFT display; manufacturer DispCo; material n/a\n- BAT-7422-A: Li-ion battery pack 7.4 V 2200 mAh (cell LA-18650-22); manufacturer Supplier A; material LiCoO2, nickel-plated steel can\n- PCM-220: Battery protection board; manufacturer Supplier A; material FR-4\n- LEAD-5: 5-lead ECG cable; manufacturer CableCo; material TPU jacket\n- ELC-220: Single-use ECG electrode (pack of 5); manufacturer Manufacturer X; material Hydrogel HG-12, foam\n- CRT-OUT: Outer shipping carton 420x320x260 mm; manufacturer BoxCo; material Corrugated C-flute\n\n3. Software\nFirmware v2.2.1, IEC 62304 Class B. No wireless interface.\n\n4. User personas\nICU nurse; ward nurse; biomedical technician.\n\n5. Use cases\nBedside monitoring in step-down units; post-operative monitoring; intra-hospital transport.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-12 battery overheating (protection board, IEC 62133-2 cell); H-17 delayed alarm indication (UI refresh design); H-21 skin irritation from electrodes (ISO 10993 tested hydrogel HG-12).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0220 (Notified Body 0000 (fictional)) valid until 2028-05-31\n- IEC 60601-1 / -1-2 / -1-8 test report TR-601-220 (Test lab (fictional))\n- IEC 62133-2 battery report TR-62133-A (Test lab (fictional))\n\n8. Change control\nv2.2.1 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Continuous ECG (3/5-lead) and heart-rate monitoring with rate alarms. 4.3in display. Li-ion 7.4 V 2200 mAh, 8 h runtime, USB-C charging. Hospital use by clinicians.",
+      "currentClassification": "FDA Class II, 21 CFR 870.2300 (DRT). EU MDR Class IIa (Rule 10)."
+    },
+    {
+      "name": "Pulse Oximeter (Demo)",
+      "model": "PO-150",
+      "version": "v1.4.0",
+      "productLine": "Patient Monitoring",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "DQA",
+      "bom": [
+        {
+          "partNumber": "PO-SEN-01",
+          "description": "Red/IR LED + photodiode sensor module",
+          "manufacturer": "OptoSense",
+          "supplier": "OptoSense",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "PO-PAD-02",
+          "description": "Finger pad",
+          "manufacturer": "SiliCo",
+          "supplier": "SiliCo",
+          "material": "Medical silicone 40 Shore A",
+          "quantity": "2",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "PO-HSG-03",
+          "description": "Clip housing",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "PC",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "PO-OLED-04",
+          "description": "0.96in OLED display",
+          "manufacturer": "DispCo",
+          "supplier": "DispCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "PO-MCU-05",
+          "description": "Main PCB with MCU",
+          "manufacturer": "BoardWorks",
+          "supplier": "BoardWorks",
+          "material": "FR-4",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "PO-SPR-06",
+          "description": "Hinge spring",
+          "manufacturer": "SpringTech",
+          "supplier": "SpringTech",
+          "material": "Stainless steel 302",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "PO-LAN-07",
+          "description": "Lanyard",
+          "manufacturer": "CordCo",
+          "supplier": "CordCo",
+          "material": "Polyester",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0150",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2023-09-01",
+          "expiresOn": "2028-08-31",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "ISO 80601-2-61 clinical accuracy report",
+          "certNumber": "TR-80601-150",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2021-11-15",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": "Desaturation study, 12 subjects"
+        },
+        {
+          "certType": "FDA 510(k) clearance",
+          "certNumber": "K000150 (placeholder)",
+          "authority": "US FDA",
+          "issuedOn": "2021-05-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Pulse Oximeter (Demo) model PO-150 v1.4.0\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nSpot-check measurement of functional oxygen saturation (SpO2) and pulse rate of adult and paediatric patients in hospitals, clinics and home use.\nSpecification: Fingertip SpO2 (70-100 %, +/-2 %) and pulse rate (30-250 bpm). OLED display, 2x AAA batteries, 30 h operation.\nClassification: FDA Class II, 21 CFR 870.2700 (DQA). EU MDR Class IIa.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- PO-SEN-01: Red/IR LED + photodiode sensor module; manufacturer OptoSense; material n/a\n- PO-PAD-02: Finger pad; manufacturer SiliCo; material Medical silicone 40 Shore A\n- PO-HSG-03: Clip housing; manufacturer PolyCo; material PC\n- PO-OLED-04: 0.96in OLED display; manufacturer DispCo; material n/a\n- PO-MCU-05: Main PCB with MCU; manufacturer BoardWorks; material FR-4\n- PO-SPR-06: Hinge spring; manufacturer SpringTech; material Stainless steel 302\n- PO-LAN-07: Lanyard; manufacturer CordCo; material Polyester\n\n3. Software\nFirmware v1.4.0, IEC 62304 Class B. SpO2 algorithm SPA-3 (red/IR ratio, motion filter).\n\n4. User personas\nClinic nurse; home-care patient; paramedic.\n\n5. Use cases\nSpot checks at triage; home monitoring of COPD patients; ambulance use.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-03 inaccurate SpO2 at low perfusion (algorithm validated per ISO 80601-2-61); H-07 skin pressure injury (silicone pad design); H-11 battery leakage (sealed compartment).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0150 (Notified Body 0000 (fictional)) valid until 2028-08-31\n- ISO 80601-2-61 clinical accuracy report TR-80601-150 (Test lab (fictional))\n- FDA 510(k) clearance K000150 (placeholder) (US FDA)\n\n8. Change control\nv1.4.0 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Fingertip SpO2 (70-100 %, +/-2 %) and pulse rate (30-250 bpm). OLED display, 2x AAA batteries, 30 h operation.",
+      "currentClassification": "FDA Class II, 21 CFR 870.2700 (DQA). EU MDR Class IIa."
+    },
+    {
+      "name": "Infusion Pump (Demo)",
+      "model": "IP-410",
+      "version": "v1.8.0",
+      "productLine": "Therapeutic Devices",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "FRN",
+      "bom": [
+        {
+          "partNumber": "IP-MTR-01",
+          "description": "Stepper motor with encoder",
+          "manufacturer": "MotionCorp",
+          "supplier": "MotionCorp",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IP-PMP-02",
+          "description": "Peristaltic pumping mechanism",
+          "manufacturer": "PumpWorks",
+          "supplier": "PumpWorks",
+          "material": "POM, stainless steel",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "STK-PRS-200",
+          "description": "Piezo-resistive pressure / force sensor STK-PRS-200 (downstream occlusion)",
+          "manufacturer": "SensorTek",
+          "supplier": "SensorTek",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IP-AIL-07",
+          "description": "Ultrasonic air-in-line sensor",
+          "manufacturer": "SonicSense",
+          "supplier": "SonicSense",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "CP-LI-18650",
+          "description": "Li-ion backup battery 10.8 V 2600 mAh (CellPower 18650 cells, CP-LI-18650)",
+          "manufacturer": "CellPower",
+          "supplier": "CellPower",
+          "material": "NMC",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "RN-WIFI-24",
+          "description": "Wi-Fi module RN-WIFI-24, 802.11 b/g/n",
+          "manufacturer": "RadioNet",
+          "supplier": "RadioNet",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IP-HSG-08",
+          "description": "Housing",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "PC-ABS, UL94 V-0",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IP-DSP-09",
+          "description": "5in touch display",
+          "manufacturer": "DispCo",
+          "supplier": "DispCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IP-DOOR-10",
+          "description": "Pump door with latch",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "PC",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0410",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2023-03-01",
+          "expiresOn": "2028-02-29",
+          "status": "Active",
+          "notes": "Annex IX, Class IIb"
+        },
+        {
+          "certType": "IEC 60601-2-24 test report",
+          "certNumber": "TR-60601-2-24-410",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2022-08-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "FDA 510(k) clearance",
+          "certNumber": "K000410 (placeholder)",
+          "authority": "US FDA",
+          "issuedOn": "2022-12-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Infusion Pump (Demo) model IP-410 v1.8.0\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nControlled delivery of IV fluids and medications to adult and paediatric patients in hospitals by trained clinicians.\nSpecification: Volumetric large-volume infusion pump, 0.1-999 mL/h, accuracy +/-5 %. Occlusion, air-in-line and door-open alarms. Drug library with dose error reduction. Li-ion 10.8 V backup battery, 6 h.\nClassification: FDA Class II, 21 CFR 880.5725 (FRN). EU MDR Class IIb (Rule 12).\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- IP-MTR-01: Stepper motor with encoder; manufacturer MotionCorp; material n/a\n- IP-PMP-02: Peristaltic pumping mechanism; manufacturer PumpWorks; material POM, stainless steel\n- STK-PRS-200: Downstream occlusion pressure sensor; manufacturer SensorTek; material n/a\n- IP-AIL-07: Ultrasonic air-in-line sensor; manufacturer SonicSense; material n/a\n- CP-LI-18650: Li-ion backup battery 10.8 V 2600 mAh; manufacturer CellPower; material NMC\n- RN-WIFI-24: Wi-Fi module 802.11 b/g/n; manufacturer RadioNet; material n/a\n- IP-HSG-08: Housing; manufacturer PolyCo; material PC-ABS, UL94 V-0\n- IP-DSP-09: 5in touch display; manufacturer DispCo; material n/a\n- IP-DOOR-10: Pump door with latch; manufacturer PolyCo; material PC\n\n3. Software\nFirmware v1.8.0, IEC 62304 Class C (drug delivery). Drug library DL-2026.1. Wi-Fi module for library updates (WPA2-Enterprise).\n\n4. User personas\nICU nurse; pharmacist (drug library owner); biomedical technician.\n\n5. Use cases\nContinuous IV infusion; intermittent antibiotic delivery; chemotherapy with dose limits.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-01 over-infusion (dual motor encoder + pressure check); H-04 air embolism (ultrasonic air-in-line sensor IP-AIL-07); H-09 drug library error (checksum + pharmacist approval); H-14 cyber attack on Wi-Fi (encryption, signed updates).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0410 (Notified Body 0000 (fictional)) valid until 2028-02-29\n- IEC 60601-2-24 test report TR-60601-2-24-410 (Test lab (fictional))\n- FDA 510(k) clearance K000410 (placeholder) (US FDA)\n\n8. Change control\nv1.8.0 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Volumetric large-volume infusion pump, 0.1-999 mL/h, accuracy +/-5 %. Occlusion, air-in-line and door-open alarms. Drug library with dose error reduction. Li-ion 10.8 V backup battery, 6 h.",
+      "currentClassification": "FDA Class II, 21 CFR 880.5725 (FRN). EU MDR Class IIb (Rule 12)."
+    },
+    {
+      "name": "ICU Ventilator (Demo)",
+      "model": "VT-500",
+      "version": "v3.1.2",
+      "productLine": "Respiratory Care",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "CBK",
+      "bom": [
+        {
+          "partNumber": "VT-TRB-01",
+          "description": "Blower turbine",
+          "manufacturer": "AirMotion",
+          "supplier": "AirMotion",
+          "material": "Aluminium, PEEK",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "VT-FLW-02",
+          "description": "Flow sensor (hot wire)",
+          "manufacturer": "FlowSense",
+          "supplier": "FlowSense",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "VT-O2S-03",
+          "description": "Galvanic oxygen sensor",
+          "manufacturer": "OxyCell",
+          "supplier": "OxyCell",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "VT-VLV-04",
+          "description": "Exhalation / safety relief valve",
+          "manufacturer": "ValveCo",
+          "supplier": "ValveCo",
+          "material": "Silicone, PSU",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "CP-LI-18650",
+          "description": "Internal battery 14.4 V 5200 mAh (CellPower 18650 cells, CP-LI-18650)",
+          "manufacturer": "CellPower",
+          "supplier": "CellPower",
+          "material": "NMC",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "VT-FLT-06",
+          "description": "Inlet HEPA filter",
+          "manufacturer": "FilterPro",
+          "supplier": "FilterPro",
+          "material": "Glass fibre",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "VT-CPU-07",
+          "description": "Control board",
+          "manufacturer": "BoardWorks",
+          "supplier": "BoardWorks",
+          "material": "FR-4",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "VT-DSP-08",
+          "description": "12in touch display",
+          "manufacturer": "DispCo",
+          "supplier": "DispCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0500",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2022-11-01",
+          "expiresOn": "2027-10-31",
+          "status": "Active",
+          "notes": "Annex IX, Class IIb"
+        },
+        {
+          "certType": "ISO 80601-2-12 test report",
+          "certNumber": "TR-80601-2-12-500",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2022-06-20",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - ICU Ventilator (Demo) model VT-500 v3.1.2\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nContinuous or intermittent ventilatory support of adult and paediatric patients in intensive care, operated by qualified clinicians.\nSpecification: Continuous ventilator for adult/paediatric ICU. Volume and pressure modes, NIV. Tidal volume 50-2000 mL. Turbine-driven, internal battery 60 min.\nClassification: FDA Class II, 21 CFR 868.5895 (CBK). EU MDR Class IIb.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- VT-TRB-01: Blower turbine; manufacturer AirMotion; material Aluminium, PEEK\n- VT-FLW-02: Flow sensor (hot wire); manufacturer FlowSense; material n/a\n- VT-O2S-03: Galvanic oxygen sensor; manufacturer OxyCell; material n/a\n- VT-VLV-04: Exhalation / safety relief valve; manufacturer ValveCo; material Silicone, PSU\n- CP-LI-18650: Internal battery 14.4 V 5200 mAh; manufacturer CellPower; material NMC\n- VT-FLT-06: Inlet HEPA filter; manufacturer FilterPro; material Glass fibre\n- VT-CPU-07: Control board; manufacturer BoardWorks; material FR-4\n- VT-DSP-08: 12in touch display; manufacturer DispCo; material n/a\n\n3. Software\nFirmware v3.1.2, IEC 62304 Class C.\n\n4. User personas\nRespiratory therapist; ICU physician; biomedical technician.\n\n5. Use cases\nInvasive ventilation in ICU; non-invasive ventilation; intra-hospital transport on battery.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-02 loss of ventilation (backup battery, high-priority alarm); H-05 barotrauma (pressure limit, relief valve VT-VLV-04); H-10 O2 sensor drift (daily calibration).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0500 (Notified Body 0000 (fictional)) valid until 2027-10-31\n- ISO 80601-2-12 test report TR-80601-2-12-500 (Test lab (fictional))\n\n8. Change control\nv3.1.2 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Continuous ventilator for adult/paediatric ICU. Volume and pressure modes, NIV. Tidal volume 50-2000 mL. Turbine-driven, internal battery 60 min.",
+      "currentClassification": "FDA Class II, 21 CFR 868.5895 (CBK). EU MDR Class IIb."
+    },
+    {
+      "name": "Blood Pressure Monitor (Demo)",
+      "model": "BP-300",
+      "version": "v2.0.3",
+      "productLine": "Patient Monitoring",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "DXN",
+      "bom": [
+        {
+          "partNumber": "BP-CUF-01",
+          "description": "Arm cuff 22-42 cm",
+          "manufacturer": "CuffCo",
+          "supplier": "CuffCo",
+          "material": "Nylon, TPU bladder",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "BP-PMP-02",
+          "description": "Micro air pump",
+          "manufacturer": "AirMotion",
+          "supplier": "AirMotion",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "BP-VLV-03",
+          "description": "Deflation / safety valve",
+          "manufacturer": "ValveCo",
+          "supplier": "ValveCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "STK-PRS-200",
+          "description": "Piezo-resistive pressure / force sensor STK-PRS-200 (cuff pressure)",
+          "manufacturer": "SensorTek",
+          "supplier": "SensorTek",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "RN-BLE-52",
+          "description": "BLE 5.2 module RN-BLE-52",
+          "manufacturer": "RadioNet",
+          "supplier": "RadioNet",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "BP-LCD-06",
+          "description": "Segment LCD",
+          "manufacturer": "DispCo",
+          "supplier": "DispCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "BP-HSG-07",
+          "description": "Housing",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "ABS",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0300",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2024-01-15",
+          "expiresOn": "2029-01-14",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "ISO 81060-2 clinical validation",
+          "certNumber": "TR-81060-300",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2023-05-10",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "FDA 510(k) clearance",
+          "certNumber": "K000300 (placeholder)",
+          "authority": "US FDA",
+          "issuedOn": "2023-09-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "Radio Equipment Directive / FCC Part 15 report",
+          "certNumber": "TR-RED-300",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2023-04-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Blood Pressure Monitor (Demo) model BP-300 v2.0.3\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nNon-invasive measurement of systolic/diastolic blood pressure and pulse rate in adults at home and in clinics.\nSpecification: Automatic oscillometric upper-arm blood pressure monitor, 0-299 mmHg, +/-3 mmHg. Cuff 22-42 cm. Bluetooth LE for app sync. 4x AA batteries.\nClassification: FDA Class II, 21 CFR 870.1130 (DXN). EU MDR Class IIa.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- BP-CUF-01: Arm cuff 22-42 cm; manufacturer CuffCo; material Nylon, TPU bladder\n- BP-PMP-02: Micro air pump; manufacturer AirMotion; material n/a\n- BP-VLV-03: Deflation / safety valve; manufacturer ValveCo; material n/a\n- STK-PRS-200: Pressure transducer; manufacturer SensorTek; material n/a\n- RN-BLE-52: BLE 5.0 module; manufacturer RadioNet; material n/a\n- BP-LCD-06: Segment LCD; manufacturer DispCo; material n/a\n- BP-HSG-07: Housing; manufacturer PolyCo; material ABS\n\n3. Software\nFirmware v2.0.3, IEC 62304 Class B. BLE 5.0 module; companion app out of scope.\n\n4. User personas\nHome user with hypertension; GP clinic nurse.\n\n5. Use cases\nDaily home BP tracking; clinic spot measurement.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-06 inaccurate reading (validated per ISO 81060-2); H-08 over-inflation (pressure limit 300 mmHg, safety valve BP-VLV-03); H-13 data privacy via BLE (pairing, encryption).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0300 (Notified Body 0000 (fictional)) valid until 2029-01-14\n- ISO 81060-2 clinical validation TR-81060-300 (Test lab (fictional))\n- FDA 510(k) clearance K000300 (placeholder) (US FDA)\n- Radio Equipment Directive / FCC Part 15 report TR-RED-300 (Test lab (fictional))\n\n8. Change control\nv2.0.3 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Automatic oscillometric upper-arm blood pressure monitor, 0-299 mmHg, +/-3 mmHg. Cuff 22-42 cm. Bluetooth LE for app sync. 4x AA batteries.",
+      "currentClassification": "FDA Class II, 21 CFR 870.1130 (DXN). EU MDR Class IIa."
+    },
+    {
+      "name": "AED Defibrillator (Demo)",
+      "model": "AED-90",
+      "version": "v4.2.0",
+      "productLine": "Emergency Care",
+      "riskClass": "Class III",
+      "markets": "US, EU",
+      "fdaProductCode": "MKJ",
+      "bom": [
+        {
+          "partNumber": "AED-CAP-01",
+          "description": "High-voltage capacitor 200 uF",
+          "manufacturer": "CapTech",
+          "supplier": "CapTech",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "AED-HV-02",
+          "description": "HV charging board",
+          "manufacturer": "BoardWorks",
+          "supplier": "BoardWorks",
+          "material": "FR-4",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "AED-BAT-03",
+          "description": "Lithium primary battery pack 12 V",
+          "manufacturer": "LithPower",
+          "supplier": "LithPower",
+          "material": "LiMnO2",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "AED-PAD-04",
+          "description": "Adult defibrillation electrode pads",
+          "manufacturer": "PadCo",
+          "supplier": "PadCo",
+          "material": "Hydrogel, tin-coated foil",
+          "quantity": "1",
+          "unit": "pr",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "AED-SPK-05",
+          "description": "Speaker for voice prompts",
+          "manufacturer": "AudioCo",
+          "supplier": "AudioCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "AED-HSG-06",
+          "description": "Rugged housing IP55",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "PC + TPE overmould",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "FDA PMA approval",
+          "certNumber": "P000090 (placeholder)",
+          "authority": "US FDA",
+          "issuedOn": "2020-10-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0090",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2023-02-01",
+          "expiresOn": "2028-01-31",
+          "status": "Active",
+          "notes": "Annex IX + clinical evaluation, Class III"
+        },
+        {
+          "certType": "IEC 60601-2-4 test report",
+          "certNumber": "TR-60601-2-4-90",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2020-03-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - AED Defibrillator (Demo) model AED-90 v4.2.0\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nTreatment of sudden cardiac arrest (ventricular fibrillation / pulseless VT) in adults and children, used by lay rescuers and professionals.\nSpecification: Semi-automatic external defibrillator, biphasic 150-200 J. Voice prompts, rhythm analysis. Lithium primary battery 12 V (5-year standby), self-test daily.\nClassification: FDA Class III, 21 CFR 870.5310 (MKJ), PMA device. EU MDR Class III.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- AED-CAP-01: High-voltage capacitor 200 uF; manufacturer CapTech; material n/a\n- AED-HV-02: HV charging board; manufacturer BoardWorks; material FR-4\n- AED-BAT-03: Lithium primary battery pack 12 V; manufacturer LithPower; material LiMnO2\n- AED-PAD-04: Adult defibrillation electrode pads; manufacturer PadCo; material Hydrogel, tin-coated foil\n- AED-SPK-05: Speaker for voice prompts; manufacturer AudioCo; material n/a\n- AED-HSG-06: Rugged housing IP55; manufacturer PolyCo; material PC + TPE overmould\n\n3. Software\nFirmware v4.2.0, IEC 62304 Class C. Shock advisory algorithm SAA-4.\n\n4. User personas\nUntrained lay rescuer; security guard; paramedic.\n\n5. Use cases\nPublic-access defibrillation (airports, offices); first-responder vehicles.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-01 failure to shock shockable rhythm (algorithm sensitivity >= 90 %); H-02 inappropriate shock (specificity >= 95 %); H-08 battery depletion in standby (daily self-test, status LED).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- FDA PMA approval P000090 (placeholder) (US FDA)\n- EU MDR CE certificate CE-DEMO-0090 (Notified Body 0000 (fictional)) valid until 2028-01-31\n- IEC 60601-2-4 test report TR-60601-2-4-90 (Test lab (fictional))\n\n8. Change control\nv4.2.0 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Semi-automatic external defibrillator, biphasic 150-200 J. Voice prompts, rhythm analysis. Lithium primary battery 12 V (5-year standby), self-test daily.",
+      "currentClassification": "FDA Class III, 21 CFR 870.5310 (MKJ), PMA device. EU MDR Class III."
+    },
+    {
+      "name": "Clinical Thermometer (Demo)",
+      "model": "TH-20",
+      "version": "v1.1.0",
+      "productLine": "Diagnostics",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "FLL",
+      "bom": [
+        {
+          "partNumber": "TH-PRB-01",
+          "description": "Probe tip with thermistor",
+          "manufacturer": "ThermoSense",
+          "supplier": "ThermoSense",
+          "material": "Stainless steel 304",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "TH-THM-02",
+          "description": "NTC thermistor 10k",
+          "manufacturer": "ThermoSense",
+          "supplier": "ThermoSense",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "TH-LCD-03",
+          "description": "Segment LCD",
+          "manufacturer": "DispCo",
+          "supplier": "DispCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "TH-BAT-04",
+          "description": "CR2032 coin cell",
+          "manufacturer": "CellPower",
+          "supplier": "CellPower",
+          "material": "Lithium",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "TH-DOOR-05",
+          "description": "Screw-locked battery door",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "ABS",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "TH-HSG-06",
+          "description": "Body housing",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "ABS, antimicrobial additive",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0020",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2024-03-01",
+          "expiresOn": "2029-02-28",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "ISO 80601-2-56 test report",
+          "certNumber": "TR-80601-2-56-20",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2023-11-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Clinical Thermometer (Demo) model TH-20 v1.1.0\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nMeasurement of body temperature in adults and children at home and in clinics.\nSpecification: Electronic oral/axillary thermometer, 32-43 C, +/-0.1 C, 10 s predictive mode. CR2032 coin cell.\nClassification: FDA Class II, 21 CFR 880.2910 (FLL). EU MDR Class IIa.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- TH-PRB-01: Probe tip with thermistor; manufacturer ThermoSense; material Stainless steel 304\n- TH-THM-02: NTC thermistor 10k; manufacturer ThermoSense; material n/a\n- TH-LCD-03: Segment LCD; manufacturer DispCo; material n/a\n- TH-BAT-04: CR2032 coin cell; manufacturer CellPower; material Lithium\n- TH-DOOR-05: Screw-locked battery door; manufacturer PolyCo; material ABS\n- TH-HSG-06: Body housing; manufacturer PolyCo; material ABS, antimicrobial additive\n\n3. Software\nFirmware v1.1.0, IEC 62304 Class A. Predictive algorithm PT-2.\n\n4. User personas\nParent at home; clinic nurse.\n\n5. Use cases\nHome fever check; clinic triage.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-04 inaccurate reading (ISO 80601-2-56 testing); H-09 swallowing of battery by child (screw-locked battery door TH-DOOR-05).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0020 (Notified Body 0000 (fictional)) valid until 2029-02-28\n- ISO 80601-2-56 test report TR-80601-2-56-20 (Test lab (fictional))\n\n8. Change control\nv1.1.0 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Electronic oral/axillary thermometer, 32-43 C, +/-0.1 C, 10 s predictive mode. CR2032 coin cell.",
+      "currentClassification": "FDA Class II, 21 CFR 880.2910 (FLL). EU MDR Class IIa."
+    },
+    {
+      "name": "Ultrasound Scanner (Demo)",
+      "model": "US-700",
+      "version": "v5.0.1",
+      "productLine": "Imaging",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "IYO",
+      "bom": [
+        {
+          "partNumber": "US-PRB-C5",
+          "description": "Convex probe 2-5 MHz",
+          "manufacturer": "TransduCo",
+          "supplier": "TransduCo",
+          "material": "PZT array, silicone lens",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "US-PRB-L12",
+          "description": "Linear probe 5-12 MHz",
+          "manufacturer": "TransduCo",
+          "supplier": "TransduCo",
+          "material": "PZT array, silicone lens",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "US-BF-03",
+          "description": "Beamformer board",
+          "manufacturer": "BoardWorks",
+          "supplier": "BoardWorks",
+          "material": "FR-4",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "US-SOM-04",
+          "description": "System-on-module (ARM)",
+          "manufacturer": "ComputeCo",
+          "supplier": "ComputeCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "US-DSP-05",
+          "description": "15in touch display",
+          "manufacturer": "DispCo",
+          "supplier": "DispCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "CP-LI-18650",
+          "description": "Li-ion battery 14.4 V 6800 mAh (CellPower 18650 cells, CP-LI-18650)",
+          "manufacturer": "CellPower",
+          "supplier": "CellPower",
+          "material": "NMC",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "RN-WIFI-24",
+          "description": "Wi-Fi module RN-WIFI-24, 802.11 b/g/n",
+          "manufacturer": "RadioNet",
+          "supplier": "RadioNet",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0700",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2023-07-01",
+          "expiresOn": "2028-06-30",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "IEC 60601-2-37 acoustic output report",
+          "certNumber": "TR-60601-2-37-700",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2022-12-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "FDA 510(k) clearance",
+          "certNumber": "K000700 (placeholder)",
+          "authority": "US FDA",
+          "issuedOn": "2023-02-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Ultrasound Scanner (Demo) model US-700 v5.0.1\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nDiagnostic ultrasound imaging (abdominal, obstetric, vascular, small parts) by trained sonographers and physicians in hospitals and clinics.\nSpecification: Portable diagnostic ultrasound, B-mode, colour Doppler. Convex probe 2-5 MHz and linear probe 5-12 MHz. 15in display, Wi-Fi DICOM export. Battery 90 min.\nClassification: FDA Class II, 21 CFR 892.1560 (IYO). EU MDR Class IIa.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- US-PRB-C5: Convex probe 2-5 MHz; manufacturer TransduCo; material PZT array, silicone lens\n- US-PRB-L12: Linear probe 5-12 MHz; manufacturer TransduCo; material PZT array, silicone lens\n- US-BF-03: Beamformer board; manufacturer BoardWorks; material FR-4\n- US-SOM-04: System-on-module (ARM); manufacturer ComputeCo; material n/a\n- US-DSP-05: 15in touch display; manufacturer DispCo; material n/a\n- CP-LI-18650: Li-ion battery 14.4 V 6800 mAh; manufacturer CellPower; material NMC\n- RN-WIFI-24: Wi-Fi module; manufacturer RadioNet; material n/a\n\n3. Software\nSoftware v5.0.1 (embedded Linux), IEC 62304 Class B. AI-assisted measurement tool 'AutoCalc' for fetal biometry (decision support, clinician confirms).\n\n4. User personas\nSonographer; emergency physician; obstetrician.\n\n5. Use cases\nAbdominal scans; obstetric biometry; vascular access guidance.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-03 excessive acoustic output (IEC 60601-2-37 output display MI/TI); H-06 misdiagnosis from AutoCalc error (clinician confirmation required); H-12 probe surface infection (high-level disinfection compatible).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0700 (Notified Body 0000 (fictional)) valid until 2028-06-30\n- IEC 60601-2-37 acoustic output report TR-60601-2-37-700 (Test lab (fictional))\n- FDA 510(k) clearance K000700 (placeholder) (US FDA)\n\n8. Change control\nv5.0.1 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Portable diagnostic ultrasound, B-mode, colour Doppler. Convex probe 2-5 MHz and linear probe 5-12 MHz. 15in display, Wi-Fi DICOM export. Battery 90 min.",
+      "currentClassification": "FDA Class II, 21 CFR 892.1560 (IYO). EU MDR Class IIa."
+    },
+    {
+      "name": "Blood Glucose Meter (Demo)",
+      "model": "GM-50",
+      "version": "v3.3.0",
+      "productLine": "Diagnostics",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "NBW",
+      "bom": [
+        {
+          "partNumber": "GM-STR-01",
+          "description": "GS-50 test strip",
+          "manufacturer": "StripTech",
+          "supplier": "StripTech",
+          "material": "PET, glucose oxidase enzyme, carbon ink",
+          "quantity": "50",
+          "unit": "pk",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "GM-AFE-02",
+          "description": "Analog front-end PCB",
+          "manufacturer": "BoardWorks",
+          "supplier": "BoardWorks",
+          "material": "FR-4",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "GM-LCD-03",
+          "description": "Segment LCD",
+          "manufacturer": "DispCo",
+          "supplier": "DispCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "GM-VIAL-04",
+          "description": "Strip vial with desiccant",
+          "manufacturer": "PackCo",
+          "supplier": "PackCo",
+          "material": "PP, silica gel",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "GM-LAN-05",
+          "description": "Lancing device",
+          "manufacturer": "LanceCo",
+          "supplier": "LanceCo",
+          "material": "ABS, stainless steel lancet",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "GM-HSG-06",
+          "description": "Meter housing",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "ABS",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU IVDR CE certificate",
+          "certNumber": "CE-IVD-DEMO-0050",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2024-05-01",
+          "expiresOn": "2029-04-30",
+          "status": "Active",
+          "notes": "IVDR Class C"
+        },
+        {
+          "certType": "ISO 15197:2013 accuracy report",
+          "certNumber": "TR-15197-50",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2023-08-15",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "FDA 510(k) clearance",
+          "certNumber": "K000050 (placeholder)",
+          "authority": "US FDA",
+          "issuedOn": "2022-10-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Blood Glucose Meter (Demo) model GM-50 v3.3.0\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nQuantitative measurement of glucose in fresh capillary whole blood for self-testing by people with diabetes.\nSpecification: Self-monitoring blood glucose meter, 20-600 mg/dL, 5 s test, 0.6 uL sample. Uses GS-50 test strips (glucose oxidase). 2x AAA.\nClassification: FDA Class II, 21 CFR 862.1345 (NBW, OTC). EU IVDR Class C (self-testing).\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- GM-STR-01: GS-50 test strip; manufacturer StripTech; material PET, glucose oxidase enzyme, carbon ink\n- GM-AFE-02: Analog front-end PCB; manufacturer BoardWorks; material FR-4\n- GM-LCD-03: Segment LCD; manufacturer DispCo; material n/a\n- GM-VIAL-04: Strip vial with desiccant; manufacturer PackCo; material PP, silica gel\n- GM-LAN-05: Lancing device; manufacturer LanceCo; material ABS, stainless steel lancet\n- GM-HSG-06: Meter housing; manufacturer PolyCo; material ABS\n\n3. Software\nFirmware v3.3.0, IEC 62304 Class B. Strip lot calibration via code chip.\n\n4. User personas\nPerson with type 1 or type 2 diabetes; caregiver.\n\n5. Use cases\nDaily self-testing at home; testing before insulin dosing.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-01 falsely low/high reading leading to wrong insulin dose (ISO 15197 accuracy); H-05 strip degradation by humidity (desiccant vial GM-VIAL-04).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU IVDR CE certificate CE-IVD-DEMO-0050 (Notified Body 0000 (fictional)) valid until 2029-04-30\n- ISO 15197:2013 accuracy report TR-15197-50 (Test lab (fictional))\n- FDA 510(k) clearance K000050 (placeholder) (US FDA)\n\n8. Change control\nv3.3.0 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Self-monitoring blood glucose meter, 20-600 mg/dL, 5 s test, 0.6 uL sample. Uses GS-50 test strips (glucose oxidase). 2x AAA.",
+      "currentClassification": "FDA Class II, 21 CFR 862.1345 (NBW, OTC). EU IVDR Class C (self-testing)."
+    },
+    {
+      "name": "Nebulizer (Demo)",
+      "model": "NB-12",
+      "version": "v1.0.2",
+      "productLine": "Respiratory Care",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "CAF",
+      "bom": [
+        {
+          "partNumber": "NB-CMP-01",
+          "description": "Piston compressor",
+          "manufacturer": "AirMotion",
+          "supplier": "AirMotion",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NB-CUP-02",
+          "description": "Medication cup (nebulizer kit)",
+          "manufacturer": "NebCo",
+          "supplier": "NebCo",
+          "material": "PP, medical grade",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NB-MTH-03",
+          "description": "Mouthpiece",
+          "manufacturer": "NebCo",
+          "supplier": "NebCo",
+          "material": "PP",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NB-MSK-04",
+          "description": "Paediatric mask",
+          "manufacturer": "NebCo",
+          "supplier": "NebCo",
+          "material": "PVC (DEHP-free)",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NB-TUB-05",
+          "description": "Air tubing 2 m",
+          "manufacturer": "TubeCo",
+          "supplier": "TubeCo",
+          "material": "PVC",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NB-FLT-06",
+          "description": "Air inlet filter",
+          "manufacturer": "FilterPro",
+          "supplier": "FilterPro",
+          "material": "Polyester",
+          "quantity": "5",
+          "unit": "pk",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0012",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2024-02-01",
+          "expiresOn": "2029-01-31",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "ISO 27427 aerosol characterisation",
+          "certNumber": "TR-27427-12",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2023-06-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "ISO 10993 biocompatibility (patient-contact parts)",
+          "certNumber": "TR-10993-12",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2023-05-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": "Cup, mouthpiece, mask"
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Nebulizer (Demo) model NB-12 v1.0.2\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nAerosolised delivery of prescribed inhalation medication to adults and children at home and in clinics.\nSpecification: Compressor nebulizer, particle MMAD 3.2 um, output 0.4 mL/min. Reusable medication cup and mouthpiece, mask for children. Mains powered 230/120 V.\nClassification: FDA Class II, 21 CFR 868.5630 (CAF). EU MDR Class IIa.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- NB-CMP-01: Piston compressor; manufacturer AirMotion; material n/a\n- NB-CUP-02: Medication cup (nebulizer kit); manufacturer NebCo; material PP, medical grade\n- NB-MTH-03: Mouthpiece; manufacturer NebCo; material PP\n- NB-MSK-04: Paediatric mask; manufacturer NebCo; material PVC (DEHP-free)\n- NB-TUB-05: Air tubing 2 m; manufacturer TubeCo; material PVC\n- NB-FLT-06: Air inlet filter; manufacturer FilterPro; material Polyester\n\n3. Software\nNo software.\n\n4. User personas\nParent of child with asthma; adult COPD patient; respiratory nurse.\n\n5. Use cases\nHome asthma treatment; clinic bronchodilator delivery.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-02 inadequate drug delivery (particle size testing per ISO 27427); H-07 cross-infection from reusable parts (cleaning/disinfection instructions); H-11 electric shock (Class II double insulation).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0012 (Notified Body 0000 (fictional)) valid until 2029-01-31\n- ISO 27427 aerosol characterisation TR-27427-12 (Test lab (fictional))\n- ISO 10993 biocompatibility (patient-contact parts) TR-10993-12 (Test lab (fictional))\n\n8. Change control\nv1.0.2 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Compressor nebulizer, particle MMAD 3.2 um, output 0.4 mL/min. Reusable medication cup and mouthpiece, mask for children. Mains powered 230/120 V.",
+      "currentClassification": "FDA Class II, 21 CFR 868.5630 (CAF). EU MDR Class IIa."
+    },
+    {
+      "name": "Electrosurgical Generator (Demo)",
+      "model": "ES-400",
+      "version": "v2.4.0",
+      "productLine": "Surgical",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "GEI",
+      "bom": [
+        {
+          "partNumber": "ES-RF-01",
+          "description": "RF power stage board",
+          "manufacturer": "BoardWorks",
+          "supplier": "BoardWorks",
+          "material": "FR-4, aluminium heatsink",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "ES-CTL-02",
+          "description": "Control board",
+          "manufacturer": "BoardWorks",
+          "supplier": "BoardWorks",
+          "material": "FR-4",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "ES-PSU-03",
+          "description": "Medical power supply 600 W",
+          "manufacturer": "PowerCo",
+          "supplier": "PowerCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "ES-REM-04",
+          "description": "Return electrode monitoring circuit",
+          "manufacturer": "SensorTek",
+          "supplier": "SensorTek",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "ES-FSW-05",
+          "description": "Dual foot-switch",
+          "manufacturer": "SwitchCo",
+          "supplier": "SwitchCo",
+          "material": "IPX8",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "ES-HSG-06",
+          "description": "Steel enclosure",
+          "manufacturer": "MetalWorks",
+          "supplier": "MetalWorks",
+          "material": "Powder-coated steel",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0400",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2022-09-01",
+          "expiresOn": "2027-08-31",
+          "status": "Active",
+          "notes": "Class IIb"
+        },
+        {
+          "certType": "IEC 60601-2-2 test report",
+          "certNumber": "TR-60601-2-2-400",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2022-04-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "FDA 510(k) clearance",
+          "certNumber": "K000400 (placeholder)",
+          "authority": "US FDA",
+          "issuedOn": "2022-07-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Electrosurgical Generator (Demo) model ES-400 v2.4.0\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nCutting and coagulation of tissue during general surgery by trained surgeons in operating rooms.\nSpecification: Monopolar and bipolar electrosurgical generator, 400 W max, cut/coag/blend modes. Return electrode monitoring (REM). Foot-switch control.\nClassification: FDA Class II, 21 CFR 878.4400 (GEI). EU MDR Class IIb.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- ES-RF-01: RF power stage board; manufacturer BoardWorks; material FR-4, aluminium heatsink\n- ES-CTL-02: Control board; manufacturer BoardWorks; material FR-4\n- ES-PSU-03: Medical power supply 600 W; manufacturer PowerCo; material n/a\n- ES-REM-04: Return electrode monitoring circuit; manufacturer SensorTek; material n/a\n- ES-FSW-05: Dual foot-switch; manufacturer SwitchCo; material IPX8\n- ES-HSG-06: Steel enclosure; manufacturer MetalWorks; material Powder-coated steel\n\n3. Software\nFirmware v2.4.0, IEC 62304 Class C (power output control).\n\n4. User personas\nSurgeon; OR nurse; biomedical technician.\n\n5. Use cases\nGeneral surgery; laparoscopic procedures (bipolar).\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-01 unintended burn at return electrode (REM monitoring ES-REM-04); H-03 excessive power output (dual power measurement); H-09 fire in O2-rich field (IFU warnings).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0400 (Notified Body 0000 (fictional)) valid until 2027-08-31\n- IEC 60601-2-2 test report TR-60601-2-2-400 (Test lab (fictional))\n- FDA 510(k) clearance K000400 (placeholder) (US FDA)\n\n8. Change control\nv2.4.0 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Monopolar and bipolar electrosurgical generator, 400 W max, cut/coag/blend modes. Return electrode monitoring (REM). Foot-switch control.",
+      "currentClassification": "FDA Class II, 21 CFR 878.4400 (GEI). EU MDR Class IIb."
+    },
+    {
+      "name": "Neonatal Incubator (Demo)",
+      "model": "NI-800",
+      "version": "v2.1.0",
+      "productLine": "Neonatal Care",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "FMZ",
+      "bom": [
+        {
+          "partNumber": "NI-HTR-01",
+          "description": "Heater element 300 W",
+          "manufacturer": "HeatCo",
+          "supplier": "HeatCo",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NI-FAN-02",
+          "description": "Circulation fan",
+          "manufacturer": "AirMotion",
+          "supplier": "AirMotion",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NI-SKN-03",
+          "description": "Skin temperature probe",
+          "manufacturer": "ThermoSense",
+          "supplier": "ThermoSense",
+          "material": "Stainless steel, PVC cable",
+          "quantity": "2",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NI-CAN-04",
+          "description": "Double-wall canopy",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "Acrylic (PMMA)",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NI-OTP-05",
+          "description": "Independent over-temperature cut-out",
+          "manufacturer": "SafeTherm",
+          "supplier": "SafeTherm",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NI-HUM-06",
+          "description": "Humidifier reservoir",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "PP",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "NI-MAT-07",
+          "description": "Infant mattress",
+          "manufacturer": "FoamCo",
+          "supplier": "FoamCo",
+          "material": "PU foam, PU-coated cover",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0800",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2023-04-01",
+          "expiresOn": "2028-03-31",
+          "status": "Active",
+          "notes": "Class IIb"
+        },
+        {
+          "certType": "IEC 60601-2-19 test report",
+          "certNumber": "TR-60601-2-19-800",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2022-10-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "ISO 10993 report - mattress cover",
+          "certNumber": "TR-10993-800",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2022-09-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Neonatal Incubator (Demo) model NI-800 v2.1.0\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nProvide a controlled thermal environment for premature and newborn infants in neonatal intensive care, operated by trained clinicians.\nSpecification: Closed infant incubator, air/skin temperature control 23-39 C, humidity 30-95 %, integrated scale. Double-wall canopy.\nClassification: FDA Class II, 21 CFR 880.5400 (FMZ). EU MDR Class IIb.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- NI-HTR-01: Heater element 300 W; manufacturer HeatCo; material n/a\n- NI-FAN-02: Circulation fan; manufacturer AirMotion; material n/a\n- NI-SKN-03: Skin temperature probe; manufacturer ThermoSense; material Stainless steel, PVC cable\n- NI-CAN-04: Double-wall canopy; manufacturer PolyCo; material Acrylic (PMMA)\n- NI-OTP-05: Independent over-temperature cut-out; manufacturer SafeTherm; material n/a\n- NI-HUM-06: Humidifier reservoir; manufacturer PolyCo; material PP\n- NI-MAT-07: Infant mattress; manufacturer FoamCo; material PU foam, PU-coated cover\n\n3. Software\nFirmware v2.1.0, IEC 62304 Class C (temperature control).\n\n4. User personas\nNICU nurse; neonatologist; biomedical technician.\n\n5. Use cases\nThermal support of premature infants; transport within NICU.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-01 infant hyperthermia (independent over-temperature cut-out NI-OTP-05 at 40 C); H-04 skin sensor detachment (alarm); H-07 CO2 build-up (fan airflow monitoring).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0800 (Notified Body 0000 (fictional)) valid until 2028-03-31\n- IEC 60601-2-19 test report TR-60601-2-19-800 (Test lab (fictional))\n- ISO 10993 report - mattress cover TR-10993-800 (Test lab (fictional))\n\n8. Change control\nv2.1.0 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Closed infant incubator, air/skin temperature control 23-39 C, humidity 30-95 %, integrated scale. Double-wall canopy.",
+      "currentClassification": "FDA Class II, 21 CFR 880.5400 (FMZ). EU MDR Class IIb."
+    },
+    {
+      "name": "Insulin Pump (Demo)",
+      "model": "IN-60",
+      "version": "v6.0.4",
+      "productLine": "Diabetes Care",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "LZG",
+      "bom": [
+        {
+          "partNumber": "IN-DRV-01",
+          "description": "Micro drive motor + lead screw",
+          "manufacturer": "MotionCorp",
+          "supplier": "MotionCorp",
+          "material": "Stainless steel",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IN-CRT-02",
+          "description": "Insulin cartridge 300 U",
+          "manufacturer": "PackCo",
+          "supplier": "PackCo",
+          "material": "COC (cyclic olefin copolymer)",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IN-SET-03",
+          "description": "Infusion set (6 mm cannula)",
+          "manufacturer": "CannulaCo",
+          "supplier": "CannulaCo",
+          "material": "FEP cannula, PE tubing",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "STK-PRS-200",
+          "description": "Piezo-resistive pressure / force sensor STK-PRS-200 (occlusion force)",
+          "manufacturer": "SensorTek",
+          "supplier": "SensorTek",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "RN-BLE-52",
+          "description": "BLE 5.2 module RN-BLE-52",
+          "manufacturer": "RadioNet",
+          "supplier": "RadioNet",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IN-BAT-06",
+          "description": "Li-ion rechargeable 3.7 V 500 mAh",
+          "manufacturer": "CellPower",
+          "supplier": "CellPower",
+          "material": "LiCoO2",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IN-HSG-07",
+          "description": "Sealed housing IPX8",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "PC + TPE",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0060",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2024-06-01",
+          "expiresOn": "2029-05-31",
+          "status": "Active",
+          "notes": "Class IIb"
+        },
+        {
+          "certType": "IEC 60601-2-24 test report",
+          "certNumber": "TR-60601-2-24-60",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2023-12-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "FDA 510(k) clearance",
+          "certNumber": "K000060 (placeholder)",
+          "authority": "US FDA",
+          "issuedOn": "2024-03-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": "Includes cybersecurity documentation"
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Insulin Pump (Demo) model IN-60 v6.0.4\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nSubcutaneous delivery of U-100 insulin for people with diabetes, operated by the patient.\nSpecification: Wearable insulin pump, basal 0.025-15 U/h, bolus up to 25 U. 300 U cartridge. BLE link to glucose sensor and smartphone app. Rechargeable Li-ion, 7 days.\nClassification: FDA Class II, 21 CFR 880.5725 (LZG). EU MDR Class IIb.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- IN-DRV-01: Micro drive motor + lead screw; manufacturer MotionCorp; material Stainless steel\n- IN-CRT-02: Insulin cartridge 300 U; manufacturer PackCo; material COC (cyclic olefin copolymer)\n- IN-SET-03: Infusion set (6 mm cannula); manufacturer CannulaCo; material FEP cannula, PE tubing\n- STK-PRS-200: Occlusion force sensor; manufacturer SensorTek; material n/a\n- RN-BLE-52: BLE 5.2 module; manufacturer RadioNet; material n/a\n- IN-BAT-06: Li-ion rechargeable 3.7 V 500 mAh; manufacturer CellPower; material LiCoO2\n- IN-HSG-07: Sealed housing IPX8; manufacturer PolyCo; material PC + TPE\n\n3. Software\nFirmware v6.0.4, IEC 62304 Class C. Bolus calculator. BLE 5.2, encrypted, signed firmware updates.\n\n4. User personas\nPerson with type 1 diabetes (teen or adult); diabetes educator.\n\n5. Use cases\nContinuous basal delivery; meal boluses; temporary basal during exercise.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-01 over-delivery / hypoglycaemia (occlusion and motor monitoring); H-02 under-delivery (occlusion alarm STK-PRS-200); H-10 unauthorised BLE command (authentication); H-12 water ingress (IPX8).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0060 (Notified Body 0000 (fictional)) valid until 2029-05-31\n- IEC 60601-2-24 test report TR-60601-2-24-60 (Test lab (fictional))\n- FDA 510(k) clearance K000060 (placeholder) (US FDA)\n\n8. Change control\nv6.0.4 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Wearable insulin pump, basal 0.025-15 U/h, bolus up to 25 U. 300 U cartridge. BLE link to glucose sensor and smartphone app. Rechargeable Li-ion, 7 days.",
+      "currentClassification": "FDA Class II, 21 CFR 880.5725 (LZG). EU MDR Class IIb."
+    },
+    {
+      "name": "IV Administration Set (Demo)",
+      "model": "IV-10",
+      "version": "rev C",
+      "productLine": "Disposables",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "FPA",
+      "bom": [
+        {
+          "partNumber": "IV-SPK-01",
+          "description": "Spike with vented cap",
+          "manufacturer": "MoldCo",
+          "supplier": "MoldCo",
+          "material": "ABS",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IV-DRP-02",
+          "description": "Drip chamber",
+          "manufacturer": "MoldCo",
+          "supplier": "MoldCo",
+          "material": "PVC (DEHP-free)",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IV-FLT-03",
+          "description": "15 um in-line filter",
+          "manufacturer": "FilterPro",
+          "supplier": "FilterPro",
+          "material": "PES membrane",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IV-TUB-04",
+          "description": "Tubing 180 cm",
+          "manufacturer": "TubeCo",
+          "supplier": "TubeCo",
+          "material": "PVC (DEHP-free)",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IV-CLP-05",
+          "description": "Roller clamp",
+          "manufacturer": "MoldCo",
+          "supplier": "MoldCo",
+          "material": "HDPE",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IV-PCH-06",
+          "description": "Sterile barrier pouch",
+          "manufacturer": "PackCo",
+          "supplier": "PackCo",
+          "material": "Tyvek / PET-PE",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "IV-YST-07",
+          "description": "Needle-free Y-site",
+          "manufacturer": "ValveCo",
+          "supplier": "ValveCo",
+          "material": "PC, silicone septum",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0010",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2023-10-01",
+          "expiresOn": "2028-09-30",
+          "status": "Active",
+          "notes": "Class IIa, sterile"
+        },
+        {
+          "certType": "EO sterilisation validation (ISO 11135)",
+          "certNumber": "TR-11135-10",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2023-01-15",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "ISO 10993 biocompatibility report",
+          "certNumber": "TR-10993-10",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2022-12-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": "Externally communicating, blood path, <24 h"
+        },
+        {
+          "certType": "FDA 510(k) clearance",
+          "certNumber": "K000010 (placeholder)",
+          "authority": "US FDA",
+          "issuedOn": "2021-08-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - IV Administration Set (Demo) model IV-10 rev C\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nDelivery of IV fluids from a container to a patient's vascular system, single use, by clinicians.\nSpecification: Gravity IV administration set, 20 drops/mL, 180 cm, roller clamp, 15 um filter, needle-free Y-site. Sterilised by ethylene oxide, SAL 10^-6, 3-year shelf life.\nClassification: FDA Class II, 21 CFR 880.5440 (FPA). EU MDR Class IIa. Sterile, single use.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- IV-SPK-01: Spike with vented cap; manufacturer MoldCo; material ABS\n- IV-DRP-02: Drip chamber; manufacturer MoldCo; material PVC (DEHP-free)\n- IV-FLT-03: 15 um in-line filter; manufacturer FilterPro; material PES membrane\n- IV-TUB-04: Tubing 180 cm; manufacturer TubeCo; material PVC (DEHP-free)\n- IV-CLP-05: Roller clamp; manufacturer MoldCo; material HDPE\n- IV-PCH-06: Sterile barrier pouch; manufacturer PackCo; material Tyvek / PET-PE\n- IV-YST-07: Needle-free Y-site; manufacturer ValveCo; material PC, silicone septum\n\n3. Software\nNo software.\n\n4. User personas\nWard nurse; ICU nurse.\n\n5. Use cases\nGravity infusion of saline; use with Infusion Pump (Demo) IP-410.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-02 particulate infusion (15 um filter IV-FLT-03); H-05 DEHP exposure (DEHP-free PVC); H-08 loss of sterility (Tyvek pouch IV-PCH-06, ISO 11607).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0010 (Notified Body 0000 (fictional)) valid until 2028-09-30\n- EO sterilisation validation (ISO 11135) TR-11135-10 (Test lab (fictional))\n- ISO 10993 biocompatibility report TR-10993-10 (Test lab (fictional))\n- FDA 510(k) clearance K000010 (placeholder) (US FDA)\n\n8. Change control\nrev C is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Gravity IV administration set, 20 drops/mL, 180 cm, roller clamp, 15 um filter, needle-free Y-site. Sterilised by ethylene oxide, SAL 10^-6, 3-year shelf life.",
+      "currentClassification": "FDA Class II, 21 CFR 880.5440 (FPA). EU MDR Class IIa. Sterile, single use."
+    },
+    {
+      "name": "Syringe Pump (Demo)",
+      "model": "SP-210",
+      "version": "v2.0.0",
+      "productLine": "Therapeutic Devices",
+      "riskClass": "Class II",
+      "markets": "US, EU",
+      "fdaProductCode": "FRN",
+      "bom": [
+        {
+          "partNumber": "SP-MTR-01",
+          "description": "Stepper motor",
+          "manufacturer": "MotionCorp",
+          "supplier": "MotionCorp",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "SP-LSC-02",
+          "description": "Lead screw and plunger driver",
+          "manufacturer": "MotionCorp",
+          "supplier": "MotionCorp",
+          "material": "Stainless steel, POM",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "SP-SZ-03",
+          "description": "Syringe size detection sensor",
+          "manufacturer": "SensorTek",
+          "supplier": "SensorTek",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "STK-PRS-200",
+          "description": "Piezo-resistive pressure / force sensor STK-PRS-200 (plunger force)",
+          "manufacturer": "SensorTek",
+          "supplier": "SensorTek",
+          "material": "",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "SP-CLP-05",
+          "description": "Anti-siphon syringe clamp",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "PC",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "CP-LI-18650",
+          "description": "Li-ion battery 7.4 V 2000 mAh (CellPower 18650 cells, CP-LI-18650)",
+          "manufacturer": "CellPower",
+          "supplier": "CellPower",
+          "material": "NMC",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        },
+        {
+          "partNumber": "SP-HSG-07",
+          "description": "Housing",
+          "manufacturer": "PolyCo",
+          "supplier": "PolyCo",
+          "material": "PC-ABS",
+          "quantity": "1",
+          "unit": "ea",
+          "rohs": "Yes",
+          "reach": "Yes"
+        }
+      ],
+      "certificates": [
+        {
+          "certType": "ISO 13485 certificate",
+          "certNumber": "QMS-DEMO-13485",
+          "authority": "Certification body (fictional)",
+          "issuedOn": "2024-12-01",
+          "expiresOn": "2027-11-30",
+          "status": "Active",
+          "notes": "Covers design and manufacture of all demo products"
+        },
+        {
+          "certType": "EU MDR CE certificate",
+          "certNumber": "CE-DEMO-0210",
+          "authority": "Notified Body 0000 (fictional)",
+          "issuedOn": "2023-12-01",
+          "expiresOn": "2028-11-30",
+          "status": "Active",
+          "notes": "Class IIb"
+        },
+        {
+          "certType": "IEC 60601-2-24 test report",
+          "certNumber": "TR-60601-2-24-210",
+          "authority": "Test lab (fictional)",
+          "issuedOn": "2023-06-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        },
+        {
+          "certType": "FDA 510(k) clearance",
+          "certNumber": "K000210 (placeholder)",
+          "authority": "US FDA",
+          "issuedOn": "2023-10-01",
+          "expiresOn": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "technicalFile": "TECHNICAL FILE SUMMARY - Syringe Pump (Demo) model SP-210 v2.0.0\nFICTIONAL DEMO DATA for testing the change-impact application. Not a real device or company.\n\n1. Device description and intended use\nPrecise delivery of small-volume IV medications (e.g. sedatives, vasopressors) in ICU, NICU and anaesthesia.\nSpecification: Syringe pump for 5-60 mL syringes, 0.01-1200 mL/h. Syringe size auto-detection, occlusion alarm, KVO mode. Li-ion battery 8 h.\nClassification: FDA Class II, 21 CFR 880.5725 (FRN). EU MDR Class IIb.\nMarkets: US, EU\n\n2. Design and key components (bill of materials)\n- SP-MTR-01: Stepper motor; manufacturer MotionCorp; material n/a\n- SP-LSC-02: Lead screw and plunger driver; manufacturer MotionCorp; material Stainless steel, POM\n- SP-SZ-03: Syringe size detection sensor; manufacturer SensorTek; material n/a\n- STK-PRS-200: Plunger force sensor; manufacturer SensorTek; material n/a\n- SP-CLP-05: Anti-siphon syringe clamp; manufacturer PolyCo; material PC\n- CP-LI-18650: Li-ion battery 7.4 V 2000 mAh; manufacturer CellPower; material NMC\n- SP-HSG-07: Housing; manufacturer PolyCo; material PC-ABS\n\n3. Software\nFirmware v2.0.0, IEC 62304 Class C. Syringe library for 40 syringe brands.\n\n4. User personas\nICU nurse; anaesthetist; NICU nurse.\n\n5. Use cases\nContinuous sedation; neonatal drug infusion; patient-controlled analgesia (PCA) mode.\n\n6. Risk management (ISO 14971) - key hazards and mitigations\nH-01 free-flow on syringe removal (anti-siphon clamp SP-CLP-05); H-03 wrong syringe size (auto-detection sensor SP-SZ-03); H-06 occlusion undetected at low rates (force sensor STK-PRS-200).\n\n7. Existing approvals and certificates\n- ISO 13485 certificate QMS-DEMO-13485 (Certification body (fictional)) valid until 2027-11-30\n- EU MDR CE certificate CE-DEMO-0210 (Notified Body 0000 (fictional)) valid until 2028-11-30\n- IEC 60601-2-24 test report TR-60601-2-24-210 (Test lab (fictional))\n- FDA 510(k) clearance K000210 (placeholder) (US FDA)\n\n8. Change control\nv2.0.0 is the current released version. Any change to the components, materials, software, labeling, intended use or suppliers listed above must be assessed through change control before implementation.\n",
+      "currentSpec": "Syringe pump for 5-60 mL syringes, 0.01-1200 mL/h. Syringe size auto-detection, occlusion alarm, KVO mode. Li-ion battery 8 h.",
+      "currentClassification": "FDA Class II, 21 CFR 880.5725 (FRN). EU MDR Class IIb."
+    }
+  ]
+}

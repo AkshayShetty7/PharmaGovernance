@@ -1,0 +1,28 @@
+# Dependencies & build output (rebuilt inside the image)
+**/node_modules
+**/dist
+**/dist-ssr
+**/build
+**/coverage
+
+# Secrets - never bake into the image; supply at runtime
+**/.env
+**/.env.*
+**/*.local
+!**/.env.example
+
+# VCS, editor, OS
+.git
+**/.gitignore
+**/.vscode
+**/.idea
+**/*.swp
+**/.DS_Store
+**/Thumbs.db
+
+# Logs & Docker files
+**/*.log
+**/npm-debug.log*
+**/Dockerfile
+**/.dockerignore
+docker-compose.yml

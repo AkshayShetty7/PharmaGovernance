@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    image: governance:latest
+    ports:
+      - "4000:4000"
+    # The app loads .env from its working dir via dotenv; mounted read-only, never copied into the image
+    volumes:
+      - ./backend/.env:/app/.env:ro
+    restart: unless-stopped
